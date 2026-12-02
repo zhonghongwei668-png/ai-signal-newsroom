@@ -9356,6 +9356,94 @@
     "7bdb5aff479b8af18ac13429724bbbbe4ad90808845204fa5d9e303ba807162a": {
       "source": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat\nZXQSEPZXQ\nDespite doomsday rumors, Anthropic’s forthcoming research appears to affect the systems that could power post-quantum cryptography—not the encryption that’s widely used today.",
       "zh": "放心，Anthropic 可能没有破解加密。但它可能构成后量子威胁\nZXQSEPZXQ\n尽管有世界末日的传言，但 Anthropic 即将进行的研究似乎会影响为后量子密码学提供动力的系统，而不是当今广泛使用的加密技术。"
+    },
+    "6244ca256c05c2c31bb9accdceaf336809ce508bb0254fbf800093062e233d76": {
+      "source": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit\nZXQSEPZXQ\nNVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber Galaxy, a full Vera Rubin NVL72 system redesigned with SpaceX for orbital computing, launching in 2027. Buck, vice president of h…",
+      "zh": "NVIDIA 的 Ian Buck：美国的 SI 基础设施正在国内建设，并进入轨道\nZXQSEPZXQ\nNVIDIA 的 Ian Buck 周二在华盛顿特区 GTC 上表示，NVIDIA 将于明年将其 Vera Rubin 超级计算机送入轨道。Buck 推出了 NVIDIA Kyber Galaxy，这是与 SpaceX 重新设计的用于轨道计算的完整 Vera Rubin NVL72 系统，将于 2027 年发射。"
+    },
+    "67c45b2960a8687396c7eb39b49229a07c237a1fd41b9076f2c6bcb9f62ec047": {
+      "source": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’\nZXQSEPZXQ\n“We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her spotlight session today at GTC Washington, D.C. For almost 30 years now, “developers were programming logic and inst…",
+      "zh": "NVIDIA 的 Kari Briski：开放模型正在推动“开发和构建软件的根本转变”\nZXQSEPZXQ\n“我们在开发和构建软件方面正在经历根本性转变，”NVIDIA 开放模型和软件副总裁 Kari Briski 今天在华盛顿特区 GTC 的聚焦会议上说道。近 30 年来，“开发人员一直在编程逻辑和安装……"
+    },
+    "70fad0a1c1c6d6db68d51da33d405345fa2aef1f67829c4d89150ec890fd8005": {
+      "source": "OpenAI and AWS expand partnership at re:Invent\nZXQSEPZXQ\nOpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "zh": "OpenAI 和 AWS 在 re:Invent 上扩大合作伙伴关系\nZXQSEPZXQ\nOpenAI 和 AWS 正在扩大合作伙伴关系，帮助企业加强网络防御并将人工智能投入生产。"
+    },
+    "e81dde5c91ddbf2932cdda45d9e544c501ae59446902386c256b27e3379e5908": {
+      "source": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents\nZXQSEPZXQ\nPutting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice president of enterprise, Tuesday at NVIDIA GTC Washington, D.C. “Agents are the new…",
+      "zh": "NVIDIA 的 Justin Boitano：为安全可靠的代理构建技术基础\nZXQSEPZXQ\n让代理发挥作用需要安全、可信的基础设施——NVIDIA 及其合作伙伴正在合作为每个行业构建这些系统，该公司企业副总裁 Justin Boitano 周二在华盛顿特区的 NVIDIA GTC 上分享道。“代理是新的……"
+    },
+    "6a3cf568bba1b13abda5260612f8fb70935aa731018e78f1456e0bfe64b25c2e": {
+      "source": "CellGemma: Predicting cell responses to help accelerate cancer research\nZXQSEPZXQ\nCellGemma: Predicting cell responses to help accelerate cancer research。",
+      "zh": "CellGemma：预测细胞反应以帮助加速癌症研究\nZXQSEPZXQ\nCellGemma：预测细胞反应，帮助加速癌症研究。"
+    },
+    "6f00689ce09ea5f878b77a7e2b4c1ea9e9168e6ec6027c5768cf9d1b85cd809d": {
+      "source": "Accurate scientific data curation and citation verification with Google Antigravity\nZXQSEPZXQ\nNew Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+      "zh": "使用 Google Antigravity 进行准确的科学数据管理和引文验证\nZXQSEPZXQ\n新的科学文献定制可将论文转化为数据集和经过验证的手稿。"
+    },
+    "64687b48b2a021ed3814b615d3a507d93567cafb3515fb47a6940b6cae81d6b4": {
+      "source": "SpaceX is planning to launch $19 billion of chips into space every year\nZXQSEPZXQ\nSpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
+      "zh": "SpaceX 计划每年向太空发射价值 190 亿美元的芯片\nZXQSEPZXQ\nSpaceX 和 Nvidia 公布了埃隆·马斯克未来 Starmind 星座的芯片配置。"
+    },
+    "b132af1c5f675243859f7158be67a2956bde1266b2a91c7f51de4e592a3d56fd": {
+      "source": "The unfolding Jensen Huang scandal: a timeline\nZXQSEPZXQ\nOur updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+      "zh": "正在展开的黄仁勋丑闻：时间表\nZXQSEPZXQ\n我们更新了自 Nvidia 联合创始人兼首席执行官黄仁勋辞职和复职以来所发生事件的时间表。"
+    },
+    "bac802fb45db66344682c22aa06590cbca9ba03d68fb349e0b6454cfa9feb5aa": {
+      "source": "3.62.2 (2026-12-02) Bug Fixes api: support websockets 17 in the realtime extra ( #4359 ) ( 358c61e )",
+      "zh": "3.62.2 (2026-12-02) Bug 修复 api：实时额外支持 websockets 17 ( #4359 ) ( 358c61e )"
+    },
+    "e7242dfc441c2b6cc27ccf0681b3814850b123b6b5f9c22609140725125b9064": {
+      "source": "You can now use Claude by talking to your Apple Watch\nZXQSEPZXQ\nA new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+      "zh": "您现在可以通过与 Apple Watch 通话来使用 Claude\nZXQSEPZXQ\n适用于 Apple Watch 的全新专用 Claude 应用程序意味着用户可以通过简单的口头命令与聊天机器人连接。"
+    },
+    "572f33b5da157f6c5da74f6d6c1111bd1a2ce3268feb1bf7ee4b6f9ddb045e6b": {
+      "source": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations\nZXQSEPZXQ\nSpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
+      "zh": "SpaceX 希望通过规避主要空气污染源法规为 Starmind 数据中心提供动力\nZXQSEPZXQ\nSpaceX 将购买超过 13,000 个 Bloom 燃料电池为 Starmind 提供动力，但空气污染法规可能会阻碍该计划。"
+    },
+    "dc2ae61ecd29716db21f30ab3428194a708e7cf46af2b8790aa20684c45abbf7": {
+      "source": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI\nZXQSEPZXQ\nAmazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI. The new EC2 P7 UltraServers…",
+      "zh": "NVIDIA 和 AWS 使 Vera Rubin 在 Amazon EC2 上全面可用，推进代理和物理 AI\nZXQSEPZXQ\n由 NVIDIA Vera Rubin 平台（包括 Vera Rubin NVL72 系统）提供支持的 Amazon EC2 P7 UltraServer 和实例现已全面上市，扩大了 AWS 客户对模型训练、推理和代理 AI 加速计算的访问范围。新的 EC2 P7 UltraServers..."
+    },
+    "c937c461dab7a2037af700693f3b3f78d0a3e6d45372c7b3fa71348992adcfe4": {
+      "source": "3.62.1 (2026-12-02) Chores upgrade ty to 1.0.0 ( #4356 ) ( 7e007e7 )",
+      "zh": "3.62.1 (2026-12-02) 杂务升级 ty 至 1.0.0 ( #4356 ) ( 7e007e7 )"
+    },
+    "1cae7372c666e167384d65e5b77cecae3d0e90035452d294b096df5de46be75c": {
+      "source": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race\nZXQSEPZXQ\nThe company has received FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, a key step toward commercialization.",
+      "zh": "埃隆·马斯克 (Elon Musk) 的 Neuralink 扩大了在大脑植入竞赛中的领先优势\nZXQSEPZXQ\n该公司已获得 FDA 批准在美国启动首个植入式脑机接口关键试验，这是迈向商业化的关键一步。"
+    },
+    "4817d8bab8f1e9d922709ffaaad513ffa3512ac41d5c88e7ae2877610322c5b2": {
+      "source": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder\nZXQSEPZXQ\nForty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
+      "zh": "曾经价值超过 10 亿美元的破产Character.AI 准备以 1000 万美元的价格将用户数据出售给匿名竞标者\nZXQSEPZXQ\n四十二名州检察长正试图阻止 Character.AI 的数据销售交易，认为买家没有义务遵守聊天机器人的隐私政策。"
+    },
+    "6261743e600ef105f8101c6a608d54f212131b017a15808a38ff37afaa09e036": {
+      "source": "Google will allow you to opt out of AI training without losing your search history\nZXQSEPZXQ\nGoogle is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to switch off the \"Searc…",
+      "zh": "谷歌将允许你选择退出人工智能培训而不会丢失你的搜索历史记录\nZXQSEPZXQ\n正如 TechCrunch 之前报道的那样，谷歌正在推出一项新设置，可以让你阻止其人工智能模型对你的活动进行训练，而无需关闭你的搜索历史记录。这是今年早些时候政策变化的逆转，该政策要求您关闭“搜索……”"
+    },
+    "fdcf0fd6bee104553584493bbc9b1bd501653422144c63849cd9ebf50ff01fba": {
+      "source": "There’s a lot of open-source robotics data all of a sudden\nZXQSEPZXQ\nOne nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
+      "zh": "突然出现大量开源机器人数据\nZXQSEPZXQ\nHugging Face 半年度开源状况报告中的一个重要数据是：共享机器人数据的人数大幅增加。"
+    },
+    "3c623121c197258ea6e39e64d0a11bf8f24b0c92f081864915f6a3a1f4b681c4": {
+      "source": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’\nZXQSEPZXQ\nAWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
+      "zh": "亚马逊发布首款开放重量模型 Ergo，保护企业“废气”\nZXQSEPZXQ\nAWS 的第一个内部开发的开放权重人工智能模型旨在成为美国（而非中国）模型，以保护企业免于与专有模型制造商共享提示和数据。"
+    },
+    "6334ac503a1f4c1c256ccc1697792b25741ebb0a35e839e69c88e68f98efd090": {
+      "source": "Meta’s Muse Charm is officially on sale\nZXQSEPZXQ\nThe social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
+      "zh": "Meta Muse Charm 正式发售\nZXQSEPZXQ\n这家社交媒体巨头的新系列人工智能可穿戴设备正式上市，成为今年最昂贵的圣诞礼物之一。"
+    },
+    "4fd4bcda83d8244cea5201d0d72bf143b694b4a916bf93632a35070524415c0f": {
+      "source": "Anthropic seemed poised to end privacy — then its research dropped\nZXQSEPZXQ\nFor days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vita…",
+      "zh": "Anthropic 似乎准备结束隐私——然后它的研究就放弃了\nZXQSEPZXQ\n几天来，人工智能世界的谣言一直在猖獗——不是关于所谓的中国间谍或大规模首次公开募股，而是关于我们所知的互联网加密的终结。备受瞩目的评论员担心内部 Anthropic AI 模型已经破解了 2048 位 RSA，这是一种加密标准。"
+    },
+    "5544fc88cc6c50fc3b4575a9ede0c07fa9baa24bbe77f5e9bbc26c1252d8bcc2": {
+      "source": "3.62.0 (2026-12-01) Features api: add health alert rules and notification retrieval ( #4355 ) ( e5718c0 ) examples: improve standalone examples and add live checks ( #4354 ) ( 8af22db ) Documentation use GPT-6.2 Sol in SDK examples ( #4352 ) ( ca8a591 )",
+      "zh": "3.62.0 (2026-12-01) 功能 API：添加健康警报规则和通知检索 (#4355) (e5718c0) 示例：改进独立示例并添加实时检查 (#4354) (8af22db) SDK 示例中使用 GPT-6.2 Sol 的文档 (#4352) (ca8a591)"
+    },
+    "3af00aedea38ea55ffde53f388486cc07ca4e3e438b6268f25f5f587cb800d0d": {
+      "source": "Google reportedly plans to ‘fundamentally shift’ Search with AI\nZXQSEPZXQ\nGoogle plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlining plans for 2027 and beyond, Google Search head Liz Reid reportedly says she wa…",
+      "zh": "据报道，谷歌计划利用人工智能“从根本上改变”搜索\nZXQSEPZXQ\n据《商业内幕》报道，谷歌计划将搜索变成一个“个人知识代理”，它了解你的兴趣并可以代表你采取行动。据报道，谷歌搜索负责人 Liz Reid 在一份概述 2027 年及以后计划的内部路线图中表示，她..."
     }
   }
 }
