@@ -9532,6 +9532,94 @@
     "73e9cb31e374f0332facad00edf7df7964c7fe5ba6571ec0c29eb6d8a7f93428": {
       "source": "Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts\nZXQSEPZXQ\nMulti-horizon demand forecasting presents challenges related to temporal accuracy and cumulative demand volume estimation, even when forecasts are already available. This study proposes Double Conditioning Architecture (DCA), a hybrid and modular neural architecture designed to…",
       "zh": "双调节架构：用于细化多水平需求预测的混合神经方法\nZXQSEPZXQ\n即使预测已经可用，多水平需求预测也带来了与时间准确性和累积需求量估计相关的挑战。这项研究提出了双重调节架构（DCA），这是一种混合模块化神经架构，旨在……"
+    },
+    "ec699e96cb0785ab4d083bed51d437b1b3ce02a9247491d6c38f38c3e52f085f": {
+      "source": "Introducing mid-conversation instructions in the Gemini API\nZXQSEPZXQ\nMid-conversation instruction and tool changes preview",
+      "zh": "在 Gemini API 中引入对话中指令\nZXQSEPZXQ\n对话中的说明和工具更改预览"
+    },
+    "fde0ed390363e06306872b1ea8caa20f74b4b874087b1ed7b50ccf91373cbac3": {
+      "source": "Welcome Qwen 4: Cutting-edge intelligence on-device\nZXQSEPZXQ\nWelcome Qwen 4: Cutting-edge intelligence on-device。",
+      "zh": "欢迎Qwen 4：尖端智能设备\nZXQSEPZXQ\n欢迎Qwen 4：尖端智能设备。"
+    },
+    "8281ccc06edd05e02e6eb011ff6a1db5fea762ef090e45ff3ef78bf4381eae93": {
+      "source": "The latest AI news we announced in November 2026\nZXQSEPZXQ\niframe showing a hero asset moving through image cards depicting different AI news updates",
+      "zh": "我们于 2026 年 11 月公布的最新 AI 新闻\nZXQSEPZXQ\niframe 显示英雄资产在描述不同 AI 新闻更新的图像卡中移动"
+    },
+    "1ca20141763392ca5a87bd501fdf3eb0541a1af9f892d946fe52885e0e877423": {
+      "source": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate\nZXQSEPZXQ\nSenators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+      "zh": "英伟达首席执行官黄仁勋在参议院的信誉受到打击\nZXQSEPZXQ\n两党参议员都对英伟达首席执行官黄仁勋的信誉提出质疑，就芯片走私到中国、他与特朗普的关系以及他与 Megaspeed 前高管的风流韵事等问题向他施压。"
+    },
+    "d3e9381430f2f1c1e549b4d3510ea7f40b5bc36392a6d15c1f5f547ee35db692": {
+      "source": "Jensen Huang lied to Congress and should be prosecuted, Warren says\nZXQSEPZXQ\nThe Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+      "zh": "沃伦表示，黄仁勋对国会撒了谎，应该受到起诉\nZXQSEPZXQ\n参议院银行委员会的民主党高层表示，她将与同事讨论将黄移交给司法部以进行可能的刑事起诉。"
+    },
+    "c00d65ab63d8b9dd951b7c9a619b23fd572e91d9d80f19302ff6225fd3e7bb24": {
+      "source": "New Model additions Qwen4 Qwen4 is a model that combines Gated DeltaNet and Qwen Sparse Attention with GatedResidual connections and a dense SwiGLU feed-forward network. In Hugging Face Transformers, Qwen4ForCausalLM handles text generation, and Qwen4ForConditionalGeneration han…",
+      "zh": "新模型添加 Qwen4 Qwen4 是一个将 Gated DeltaNet 和 Qwen Sparse Attention 与 GatedResidual 连接和密集 SwiGLU 前馈网络相结合的模型。在 Hugging Face Transformers 中，Qwen4ForCausalLM 处理文本生成，Qwen4ForConditionalGeneration 汉…"
+    },
+    "a129b9746bae3e0208f744f7982236c17ea7cedde12a1f6c1c61350a29952d85": {
+      "source": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench\nZXQSEPZXQ\nAt a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washing…",
+      "zh": "NVIDIA 的 Rory Kelleher：在医疗保健领域，人工智能代理走向床边和替补席\nZXQSEPZXQ\nNVIDIA 的 Rory Kelleher 在周三于 NVIDIA GTC Washing 举行的医疗保健聚焦会议上表示，预计到 2030 年，全球将面临 1100 万医护人员短缺的情况，超级智能可以帮助为每位患者提供更多护理和更多突破。"
+    },
+    "c58abd2e0cbbacb02b2722967584eeb5c82777ee7170de3f0a8151246badb27c": {
+      "source": "Vibe-coding startups look to advertising for growth, but spam risks loom\nZXQSEPZXQ\nGoogle-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+      "zh": "Vibe 编码初创公司希望通过广告来实现增长，但垃圾邮件风险迫在眉睫\nZXQSEPZXQ\n谷歌支持的 Emergent 和硅谷初创公司 Replit 正在将 Google Ads 集成到他们的人工智能编码平台中，以帮助用户吸引客户。"
+    },
+    "cd11a125d59f2c30fc44cc124c97265895c881bc28cb91da6ee222d0e8e9fed3": {
+      "source": "Silicon Valley, is this your king?\nZXQSEPZXQ\nYou know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I…",
+      "zh": "硅谷，这是你的王吗？\nZXQSEPZXQ\n你知道，很多人工智能支持者告诉我，黄仁勋是一位不可或缺的天才，英伟达——不，整个人工智能行业——不可能没有他，他非常有能力，并且谈判了其他人不可能谈判的供应链交易。而我……"
+    },
+    "fd3d9521e5d21c0108c263d5f91d3b2c8e76f0db29dbd7dd63b76e47a8aae037": {
+      "source": "Rumors of the encryption AI apocalypse keep coming\nZXQSEPZXQ\nThe warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of s…",
+      "zh": "关于加密人工智能末日的谣言不断出现\nZXQSEPZXQ\n警告已经变得可怕。 “不要忽视这一点。不要低估它，”Cloudflare 首席执行官 Matthew Prince 在 X 上写道。“听说……[比特币]可能已经结束了，”一篇流行的 X 帖子写道。一群人宣称“尽快”需要更先进的加密标准……"
+    },
+    "d517fef026d9999e305d23a69bea23a1f3d0383f91e85ca46b921937cf915bc3": {
+      "source": "Jensen Huang’s Story Keeps Changing\nZXQSEPZXQ\nThe Nvidia CEO spent three hours on Thursday trying to convince US senators that he is neither dishonest nor dangerously naive.",
+      "zh": "黄仁勋的故事不断变化\nZXQSEPZXQ\n这位英伟达首席执行官周四花了三个小时试图说服美国参议员，他既不不诚实，也不天真到危险的地步。"
+    },
+    "cd0125d29b8e49055d047c3b73464d27134dadcad88219564ca224fd57f25491": {
+      "source": "The most important indicator in AI hasn’t turned red yet\nZXQSEPZXQ\nClosely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+      "zh": "AI最重要的指标还没有变红\nZXQSEPZXQ\n随着计算市场评估 Nvidia 的状况，备受关注的 GPU 租赁价格保持稳定。"
+    },
+    "01ac0d584536f3da40f26c8ebb6230d18c259b1e4db4b3e000888172e256d76a": {
+      "source": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling\nZXQSEPZXQ\nNvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+      "zh": "英伟达首席执行官黄仁勋将芯片走私归咎于供应链“泄密”\nZXQSEPZXQ\n英伟达首席执行官黄仁勋周四在参议院听证会上作证称，如果客户出售芯片，该公司将无法可靠地追踪其芯片。"
+    },
+    "8e879fa11d1783825506114e2235ef8a66a378fc2c2453176a83cee1551a3d24": {
+      "source": "OpenAI slapped with a human rights complaint over its climate pollution\nZXQSEPZXQ\nOpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate actio…",
+      "zh": "OpenAI因其气候污染而受到人权投诉\nZXQSEPZXQ\n向联合国人权理事会提交的一份新投诉称，OpenAI 未能防止能源消耗大的人工智能数据中心对气候变化的影响所带来的“人权损害”。投诉指出，OpenAI“未能采取适当的行动……"
+    },
+    "73f9942d32897889a5f0470c69a6af910cc9a253fa18b686acdde56bf5e8a21a": {
+      "source": "‘The board did not ask me to leave,’ Jensen Huang says\nZXQSEPZXQ\nNvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
+      "zh": "黄仁勋说：“董事会没有要求我离开”\nZXQSEPZXQ\n英伟达首席执行官黄仁勋作证称，他从英伟达辞职是因为他与一名高级员工发生婚外情，违反了公司的行为准则。"
+    },
+    "bf546be8c392063ed00d277e4dbf84d16273a7946842899f553bd9ad9043243d": {
+      "source": "Google has a new game-making tool for ‘co-creation’ with AI\nZXQSEPZXQ\nGoogle is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publish 2D and 3D games. Google says that st…",
+      "zh": "谷歌推出新游戏制作工具，可与人工智能“共同创造”\nZXQSEPZXQ\n根据一篇博客文章，谷歌宣布推出一款名为 Pillowfort 的新实验性人工智能游戏制作工具，该工具旨在“与人工智能共同创造”。 Pillowfort 由 Gemini 4 模型系列提供支持，让人们可以构建、迭代和发布 2D 和 3D 游戏。谷歌表示，..."
+    },
+    "bca139c2b462677a4b6f6bf208f3ff7e0b061e9b229bd45e7605e801431d0e97": {
+      "source": "My AI shopping agent failed me on Black Friday\nZXQSEPZXQ\nLeading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could search for items, go through the checkout process on retaile…",
+      "zh": "我的人工智能购物代理在黑色星期五让我失望了\nZXQSEPZXQ\n在假日购物季到来之前，科技公司推出了面向消费者的机器人，这些机器人可以读取用户的电子邮件、浏览网页，并据称可以代表他们进行购物。承诺是人工智能可以搜索商品，完成零售店的结账流程……"
+    },
+    "e3e91cd836713951ce997ba22b5f3998d5fd1d16c6bac5fc285869a0ab63aa72": {
+      "source": "Huang explains why Nvidia banned Megaspeed in June 2025\nZXQSEPZXQ\nNvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
+      "zh": "黄仁勋解释了 Nvidia 在 2025 年 6 月禁止 Megaspeed 的原因\nZXQSEPZXQ\n英伟达首席执行官黄仁勋告诉立法者，由于担心芯片走私到中国，英伟达拒绝检查其设备，因此英伟达于 2025 年 6 月停止向马来西亚数据中心运营商 Megaspeed 提供人工智能芯片。"
+    },
+    "f60321a261284779643c9be8ebe501b1a35b791d49bc7cba2db8d3f367482ee9": {
+      "source": "LinkedIn still has a ton of AI posts\nZXQSEPZXQ\nThe AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, reports Bloomberg. That's despite a policy announced in May to limit the visibilit…",
+      "zh": "LinkedIn 仍然有大量人工智能帖子\nZXQSEPZXQ\n据彭博社报道，人工智能内容检测公司 GPTZero 表示，其结果显示，其检测到的 LinkedIn 帖子完全由人工智能撰写的比例从 3 月份的约 30% 跃升至 7 月份的 42%。尽管五月份宣布了一项限制可见性的政策……"
+    },
+    "1e47d978a272380b3cfb586933883d42115c2b9fa1c3d6b84ee3fb37d7ec7699": {
+      "source": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup\nZXQSEPZXQ\nAikido's revenue has grown 400% in 10 months to about $100 million.",
+      "zh": "Aikido 估值翻两番至 4B 美元，成为欧洲最有价值的网络安全初创公司\nZXQSEPZXQ\n合气道的收入在 10 个月内增长了 400%，达到约 1 亿美元。"
+    },
+    "0e57c27f51137b9a9a1b34e682c3e022409d7b37259acda9f94c6de92f6c0c87": {
+      "source": "Features api: add the beta analytics list of projects in the new projects experience api: add the organization_url_fetch_disabled error code Bug Fixes client: do not retry a dropped response body when x-should-retry is false If the connection drops or times out while a response…",
+      "zh": "功能 api：在新项目中添加项目的 beta 分析列表 体验 api：添加organization_url_fetch_disabled 错误代码 错误修复客户端：当 x-should-retry 为 false 时，不要重试丢弃的响应正文 如果响应时连接丢失或超时..."
+    },
+    "7ac380c962ca9e0e5c757a1e1600209e5242fc3a4ca51fd8ef58e4cff452b441": {
+      "source": "Amazon bans AI toys that taught kids about bondage and finding knives\nZXQSEPZXQ\nAmazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for interacting with children. The retail giant says sellers of AI toys will now be required to proactively obtain its approval before listing…",
+      "zh": "亚马逊禁止教孩子束缚和寻找刀具的人工智能玩具\nZXQSEPZXQ\n在研究人员发现一些玩具没有适当的与儿童互动的护栏后，亚马逊正在打击人工智能玩具的销售。这家零售巨头表示，人工智能玩具的卖家现在需要在上市前主动获得其批准……"
     }
   }
 }
