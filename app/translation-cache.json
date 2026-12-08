@@ -9736,6 +9736,82 @@
     "b937e2e66f70ee63eec12f16bca9b9745ca8edef3af2859e1d231304e1ba73d0": {
       "source": "Release v5.27.0 New Model additions Cohere ASR v2 Cohere ASR v2 is a Conformer encoder-decoder speech recognition model from Cohere and the successor to Cohere ASR. It comes in two sizes, 2.15B parameters and a 0.45B \"nano\" version. It adds rotary position embeddings, QK normali…",
       "zh": "版本 v5.27.0 添加新模型 Cohere ASR v2 Cohere ASR v2 是 Cohere 的 Conformer 编码器-解码器语音识别模型，也是 Cohere ASR 的后续版本。它有两种尺寸：2.15B 参数和 0.45B“纳米”版本。它添加了旋转位置嵌入、QK 法线……"
+    },
+    "cbbb9bf997aa376a468dee8c61a61de1dfc9993f9b281f28e58f03e58166d11a": {
+      "source": "Create and edit images in Search with Nano Banana 3, our best image model yet.\nZXQSEPZXQ\nCreate and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+      "zh": "使用我们迄今为止最好的图像模型 Nano Banana 3 在搜索中创建和编辑图像。\nZXQSEPZXQ\n使用 Nano Banana 3 在 Google 搜索中创建和编辑图像。享受精确的分步编辑和透明背景。看看有什么新内容。"
+    },
+    "3ec628f3a5190cc41827b998a64c716b1b30e3e784c51f0698772577b5c316e0": {
+      "source": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.\nZXQSEPZXQ\nReview your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+      "zh": "在计划 2027 年之前，使用 Google Analytics（分析）中的 Ask Advisor 查看 2026 年哪些方法有效。\nZXQSEPZXQ\n使用 Google Analytics 中的 Ask Advisor 查看您 2026 年的结果。使用对话式 Gemini 见解来诊断性能。获取详细信息。"
+    },
+    "38966adb22a65ddbb06ea93c08cb29f71721fefa1d4eb8385651a33e8bd21fd5": {
+      "source": "SPECTER3: Embeddings for scientific search and patent retrieval\nZXQSEPZXQ\nSPECTER3: Embeddings for scientific search and patent retrieval。",
+      "zh": "SPECTER3：用于科学检索和专利检索的嵌入\nZXQSEPZXQ\nSPECTER3：用于科学检索和专利检索的嵌入。"
+    },
+    "031ed61862694c752ff4473f61253d6ed0b0f8892f45b76db1a2c98a18dee6f6": {
+      "source": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA\nZXQSEPZXQ\nPerplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal kn…",
+      "zh": "Perplexity 计算机在 NVIDIA 加速计算上运行，提高 NVIDIA 的生产力\nZXQSEPZXQ\nPerplexity 正在使用 Perplexity Computer 将代理从云端扩展到用户的本地计算机，运行 NVIDIA 加速计算和 NVIDIA Nemotron 开放模型。在 NVIDIA 内部，Perplexity 的代理平台通过连接内部知识，帮助团队更快、更准确地工作……"
+    },
+    "d792fdc27de13732eb1328eddad7383c25c4f53e1a15b4082346b17b260790e3": {
+      "source": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth\nZXQSEPZXQ\nCanva is hoping to attract more users with its Cora assistant after growth slowdown",
+      "zh": "在裁员和增长放缓之后，Canva 推出了新的人工智能助手 Cora\nZXQSEPZXQ\nCanva 希望在增长放缓后通过 Cora 助手吸引更多用户"
+    },
+    "5c7c7f2e53e157d09bf64b531c168ec3d5cfc297176a030bd5d0862187e851d8": {
+      "source": "Interesting fact: Nvidia took Enron’s place on the S&P 500\nZXQSEPZXQ\nFor those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
+      "zh": "有趣的事实：英伟达取代了安然公司在标准普尔 500 指数中的位置\nZXQSEPZXQ\n对于那些忍不住将英伟达丑闻与去年的安然丑闻进行比较的人来说，这两家公司之间存在着一个有趣的交集。"
+    },
+    "d058673a5dc8622f1ba24ccd771c8c8f1db3df7c31f91c5f05477b16311ac718": {
+      "source": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption\nZXQSEPZXQ\nAnthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+      "zh": "Anthropic 禁止使用 Claude 研究广泛使用的加密中的漏洞\nZXQSEPZXQ\nAnthropic 引入了护栏，旨在阻止 Claude 用户研究尝试破解广泛使用的加密算法的方法。"
+    },
+    "a6871cbb3f77a3f84629c6d07a10a11605b477aa68808954eef95d0fd8c38703": {
+      "source": "Nori launches an AI agent to help families manage their everyday lives\nZXQSEPZXQ\nSuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+      "zh": "Nori 推出人工智能代理来帮助家庭管理日常生活\nZXQSEPZXQ\nSuperNori 可以计划膳食、订购杂货、打电话、整理家庭文件等等。"
+    },
+    "850c1d530d42bd4f4fd46110c191e4586ae890f2490fe89299a7d9b330a94366": {
+      "source": "DOJ links Megaspeed to alleged Nvidia chip smuggling\nZXQSEPZXQ\nThe US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against…",
+      "zh": "美国司法部将 Megaspeed 与涉嫌走私 Nvidia 芯片联系起来\nZXQSEPZXQ\n据美联社和纽约时报早些时候报道，美国司法部声称一名中国科技高管代表 Megaspeed 将 Nvidia 强大的人工智能芯片转移到中国。今天启封的最新起诉书以针对……的联邦案件为基础。"
+    },
+    "ea6b8f6d279ed78969c6f2fda08e82f63370cb9801a7d81bdc5b4b971a8485f3": {
+      "source": "Quiver debuts a newsreader that uses AI to organize articles by topic\nZXQSEPZXQ\nQuiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
+      "zh": "Quiver 推出了一款新闻阅读器，使用人工智能按主题组织文章\nZXQSEPZXQ\nQuiver 的新应用程序将新闻、播客、视频和社交媒体帖子整合到一个时间线中，使用设备上的人工智能来帮助您按主题过滤内容。"
+    },
+    "b70749c21410b336d3bea18c0bf53792a5085eec59bb9acf54b2f10cbc12d3f7": {
+      "source": "The creator of Pokémon Go has built an AI model that mirrors the real world\nZXQSEPZXQ\nNiantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will hel…",
+      "zh": "Pokémon Go 的创造者建立了一个反映现实世界的人工智能模型\nZXQSEPZXQ\nNiantic Spatial 推出了 Vega，这是一种人工智能模型，可以比以前更快地将照片和传感器数据转化为现实世界的准确 3D 地图。该公司是 Niantic 的衍生公司，该公司开发了极受欢迎的手机游戏 Pokémon Go，该公司表示该模型将帮助……"
+    },
+    "fff332eae1dc129ee43500bdd0e70ee011598f71dd644323a99dfda9c5df143b": {
+      "source": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it\nZXQSEPZXQ\nMicrosoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts. Smi…",
+      "zh": "微软表示“人类已经失去了对人工智能的控制”，是时候对此采取行动了\nZXQSEPZXQ\n微软总裁布拉德·史密斯周二向聚集在华盛顿特区的人群发出严厉警告：“人类已经集体失去了对我们创造的人工智能的控制。”他说，随着国会权力平衡的变化，应对措施应该是迅速采取立法行动。斯米…"
+    },
+    "409c527464f8bd1e2f2d9dd7b7048342c03588cc0d681653a627e10e3e965fc1": {
+      "source": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed\nZXQSEPZXQ\nThe men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
+      "zh": "美国指控 3 名男子将 Nvidia GPU 转售给 Megaspeed\nZXQSEPZXQ\n这些人被指控违反《出口管制改革法》、合谋走私货物以及合谋诈骗美国。"
+    },
+    "05bb9b3a24a45a346d61ffdabcccdad2b4819c8b23db5621fe36226f42995259": {
+      "source": "Canva’s new AI agent can design across its entire platform\nZXQSEPZXQ\nCanva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate presentations, docs, sheets, websites…",
+      "zh": "Canva 的新 AI 代理可以跨整个平台进行设计\nZXQSEPZXQ\nCanva 表示，它正在使用新的人工智能代理升级其平台，该代理对其格式和工具有更深入的了解，使其能够更有效地创建更好的设计。名为 Cora 的人工智能代理使用 Canva 的创意套件来生成演示文稿、文档、表格、网站……"
+    },
+    "facf8bddb2c0cc843e8637002086aa4f176c2b6ccd9f451e3a2157015cd2f40f": {
+      "source": "Google’s Nano Banana 3 adds layers to take on pro image editing\nZXQSEPZXQ\nThe company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
+      "zh": "谷歌的 Nano Banana 3 增加了图层以进行专业图像编辑\nZXQSEPZXQ\n该公司表示，该模型在区分对象方面比其前辈更好，可以将图片分成几层，并可以进行多次编辑。"
+    },
+    "787db5a98f0bf33b43c15bcd29013845e9a6b5ce30f106c8e871880b46b08442": {
+      "source": "Google’s Nano Banana 3 AI image generator can match your custom style\nZXQSEPZXQ\nGoogle is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that sometimes would be done in more powerful edi…",
+      "zh": "谷歌的 Nano Banana 3 AI 图像生成器可以匹配您的自定义风格\nZXQSEPZXQ\nGoogle 今天宣布推出新的 Nano Banana 3 图像模型，同时在 Gemini 应用程序中更新图像生成体验。作为更改的一部分，您现在可以构建“自定义样式”以与图像一起使用，并进行简单的调整，有时需要在更强大的编辑器中完成..."
+    },
+    "73890adefed32b23222827215332bf6f486d7f505036a1d729ef25a5ebf7acf6": {
+      "source": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity\nZXQSEPZXQ\nNothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+      "zh": "Nothing 售价 199 美元的笔记耳机是该公司在人工智能生产力方面的首个赌注\nZXQSEPZXQ\n没有说它选择耳塞作为会议笔记的形式因素，因为人们已经习惯携带它们"
+    },
+    "1cce05a12d189dcecf7521f956836ec0d870980713e71dca1d83cb828a8765ab": {
+      "source": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort\nZXQSEPZXQ\nFormer iPhone camera designer Johnnie Manzari, now at DeepMind, tells WIRED that AI image tools need to go beyond text prompts. Today, Google debuted a new interface for making higher-quality images.",
+      "zh": "谷歌希望人工智能艺术成长，并聘请了一位前苹果设计师来领导这项工作\nZXQSEPZXQ\n前 iPhone 相机设计师 Johnnie Manzari（现就职于 DeepMind）告诉 WIRED，AI 图像工具需要超越文本提示。今天，谷歌推出了一个用于制作更高质量图像的新界面。"
+    },
+    "3a014f450d488b576964368648fa13083c788253cf520542d3c09d93a9fec761": {
+      "source": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones\nZXQSEPZXQ\nThe AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock. Its job is to record your life, or at least your meetings, and help you remember all the most important stuff. It's not the se…",
+      "zh": "Nothing's Ear Note 是一款配有精美耳机的会议录音机\nZXQSEPZXQ\n人工智能小工具时代可能还很遥远，但有一种产品已经很受欢迎。它有很多名字：Plaud、Pocket、Notta、HiDock。它的工作是记录您的生活，或者至少记录您的会议，并帮助您记住所有最重要的事情。这不是…"
     }
   }
 }
