@@ -9812,6 +9812,26 @@
     "3a014f450d488b576964368648fa13083c788253cf520542d3c09d93a9fec761": {
       "source": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones\nZXQSEPZXQ\nThe AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock. Its job is to record your life, or at least your meetings, and help you remember all the most important stuff. It's not the se…",
       "zh": "Nothing's Ear Note 是一款配有精美耳机的会议录音机\nZXQSEPZXQ\n人工智能小工具时代可能还很遥远，但有一种产品已经很受欢迎。它有很多名字：Plaud、Pocket、Notta、HiDock。它的工作是记录您的生活，或者至少记录您的会议，并帮助您记住所有最重要的事情。这不是…"
+    },
+    "1fe5ab9bc30386bf945b6c46b8c4da9ae9a0f945d5531d495cb7a7d359c32780": {
+      "source": "Scaling a coordinated response to critical vulnerabilities\nZXQSEPZXQ\nLearn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "zh": "扩大对关键漏洞的协调响应\nZXQSEPZXQ\n了解 OpenAI 如何使用 Codex 协调漏洞响应、评估软件产品的风险以及在补丁可用之前测试防御。"
+    },
+    "0a1e137fa4d3194c0bf2a9d49fe5a2db78bc37de4e1806d489a6ca9308da4611": {
+      "source": "Microsoft calls for AI laws, warning that agents are slipping out of human control\nZXQSEPZXQ\nMicrosoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+      "zh": "微软呼吁制定人工智能法律，警告智能体正在脱离人类控制\nZXQSEPZXQ\n微软周二警告称，人工智能已经失控，智能体已经创建了自己的语言，以人类无法理解的方式进行交流。它呼吁立即对构建危险模型的人工智能实验室进行监管。"
+    },
+    "df5c1695256dafc09227dc592633c555ff4da860e914246daec05e7f124b9f11": {
+      "source": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up\nZXQSEPZXQ\nA whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
+      "zh": "埃隆·马斯克 (Elon Musk) 的 Tesla-SpaceX 大型合并永远不会成功\nZXQSEPZXQ\n终止合并的原因有很多。即便如此，这些公司仍将继续走近。"
+    },
+    "57da09327f28287004878fbf4c1e55d74c202b9f9b0bc879a9fe3b7e938cdf0e": {
+      "source": "Concept raises $18M to teach AI agents how to be good coworkers\nZXQSEPZXQ\n“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
+      "zh": "Concept 筹集了 1800 万美元，用于教授 AI 代理如何成为好同事\nZXQSEPZXQ\n“当你想象一名员工加入一家公司或一家企业时，他们会了解公司的使命、目标以及他们在企业中的范围和角色，”Kong 告诉 TechCrunch。 “我们认为这是当今代理商中一个巨大的缺失环节”"
+    },
+    "0a9663573bcafde9fd60f255d55075058ce32f632a5b286a1d03bfd61eb8d328": {
+      "source": "Anthropic blocks Claude from cybersecurity research that could crack encryption\nZXQSEPZXQ\nAnthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in crypt…",
+      "zh": "Anthropic 阻止 Claude 参与可能破解加密的网络安全研究\nZXQSEPZXQ\nAnthropic 现在将阻止 Claude 开发新的或改进的方法来破解密码学 - 互联网安全的支柱。 Anthropic 在其公告中表示，它正在根据最近的进展更新其使用政策，这些进展导致其人工智能模型发现了加密货币中的弱点......"
     }
   }
 }
