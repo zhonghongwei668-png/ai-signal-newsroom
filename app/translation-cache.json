@@ -10004,6 +10004,38 @@
     "634c9e14f1c04cc4715225bd723edd68f0f891f2eec65851d9f2c1487bad62a9": {
       "source": "Features api: add claude.ai Project filtering and grouping to the usage and cost reports api: add delivery_health.traces to beta telemetry destinations api: add Project tag filtering and grouping to the usage and cost reports api: add support for Project tags in the Admin API Bu…",
       "zh": "功能 api：将 claude.ai 项目过滤和分组添加到使用情况和成本报告 api：将 Delivery_health.traces 添加到 beta 遥测目的地 api：将项目标签过滤和分组添加到使用情况和成本报告 api：在管理 API 中添加对项目标签的支持"
+    },
+    "9fe694adc9d8621dfd32dea91169c6e90c546dc1e34eb43b5c2237b2ce161788": {
+      "source": "Introducing GPT‑6.3 Astra\nZXQSEPZXQ\nWe’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "zh": "GPT-6.3 Astra 简介\nZXQSEPZXQ\n我们推出 GPT‑6.3 Astra，这是我们的新旗舰模型，可满足您最艰苦的工作。"
+    },
+    "fa44d1503f4b0dd37d4e766b974feb099ef30c512a5be5e0ce43cbc9cc0ec36c": {
+      "source": "Zoox co-founder’s newest project is a shape-shifting delivery robot\nZXQSEPZXQ\nHyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+      "zh": "Zoox联合创始人的最新项目是变形送货机器人\nZXQSEPZXQ\n由蒂姆·肯特利·克莱 (Tim Kentley-Klay) 联合创立的 Hyprlabs 公司表示，它致力于建立一种为客户免除送货费的商业模式。"
+    },
+    "c1bc041c686b62e958e28c187fcf3ec601aa586620be25367e6e195627d8e54d": {
+      "source": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?\nZXQSEPZXQ\nSpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+      "zh": "SpaceX 正在其数据中心周围建造一堵 64 英尺高的墙。会停止投诉吗？\nZXQSEPZXQ\nSpaceX 的 Colossus 数据中心一直是诉讼的目标，声称它们存在噪音滋扰。也许一堵墙就能解决问题？"
+    },
+    "cbb2d5b57f9c604d74cecf3eb9481fcb231cf02a74afe48b2340cbf39525af71": {
+      "source": "Google’s SynthID Detector is checking for C2PA metadata now\nZXQSEPZXQ\nNow Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI…",
+      "zh": "Google 的 SynthID 检测器现在正在检查 C2PA 元数据\nZXQSEPZXQ\n现在，Google 的 SynthID 检测器还可以发现 C2PA 内容凭据，以标记更多 AI 生成或 AI 编辑的媒体实例，并提供其制作方式的背景。 SynthID 是 Google 开发的一种水印方法，可以指示上传内容是否是使用 AI 制作或编辑的……"
+    },
+    "b5a045265c4ccc9279e40dcc795c264ee24b8f7b99c588573acdcbd88aae0522": {
+      "source": "Why dim software factories are the way forward\nZXQSEPZXQ\nIn the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxu…",
+      "zh": "为什么昏暗的软件工厂是前进的方向\nZXQSEPZXQ\n在 20 世纪 80 年代，大多数汽车的制造水平不如今天。通常，这些零件并不能很好地组装在一起，而且它们从装配线上下来仍然需要工作。制造商以“最终修复”的心态来扩大产量。然后，在 1992 年，雷克萨斯（丰田的豪华车……"
+    },
+    "ae5c1906b79d607d8422152a32031d1945485640de0d2da8a40677d248791ffa": {
+      "source": "SpaceX-inspired heat pump startup raises $320M to cool data centers\nZXQSEPZXQ\nKarman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+      "zh": "受 SpaceX 启发的热泵初创公司筹集了 3.2 亿美元来冷却数据中心\nZXQSEPZXQ\nKarman 声称其 HPU 可以输送 10 兆瓦的热量，可以取代 5 台传统冷水机，同时能耗减少 10%。"
+    },
+    "946175be0400e683bbe9e284ac6d7e09f5c7cfddcd20b3b5642d59bcf3ac9174": {
+      "source": "3.67.0 (2026-12-11) Features api: add GPT-6.3 Astra to Responses and Chat Completions ( ecdc740 ) api: add hosted and client-side video reads ( ecdc740 ) api: add organization and project text watermarking settings ( #4398 ) ( 9a64cf7 ) api: add persistent reasoning and clock to…",
+      "zh": "3.67.0 (2026-12-11) 功能 api：将 GPT-6.3 Astra 添加到响应和聊天完成 ( ecdc740 ) api：添加托管和客户端视频读取 ( ecdc740 ) api：添加组织和项目文本水印设置 ( #4398 ) ( 9a64cf7 ) api：添加持久推理和时钟到…"
+    },
+    "6013c141874011afbacdf1264895c258aae1c94d8d9e842aced3b5fdf99db493": {
+      "source": "Sex, drugs, and security clearances: The trouble with nationalizing AI\nZXQSEPZXQ\nU.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+      "zh": "性、毒品和安全许可：人工智能国有化的麻烦\nZXQSEPZXQ\n美国官员正在探索人工智能的“软国有化”，但外国公民身份、吸毒和非常规的生活方式可能会使硅谷一些最受欢迎的前沿人工智能研究人员的安全审查变得复杂。"
     }
   }
 }
