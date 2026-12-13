@@ -10036,6 +10036,26 @@
     "6013c141874011afbacdf1264895c258aae1c94d8d9e842aced3b5fdf99db493": {
       "source": "Sex, drugs, and security clearances: The trouble with nationalizing AI\nZXQSEPZXQ\nU.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
       "zh": "性、毒品和安全许可：人工智能国有化的麻烦\nZXQSEPZXQ\n美国官员正在探索人工智能的“软国有化”，但外国公民身份、吸毒和非常规的生活方式可能会使硅谷一些最受欢迎的前沿人工智能研究人员的安全审查变得复杂。"
+    },
+    "6cfa5cce68b5d1a2caf4db956d99e45f58e8f03c139f8ef66f53daa0bbc21e3f": {
+      "source": "Google may have paused its work with data labeling startup Mercor\nZXQSEPZXQ\nThe news is ostensibly unrelated to accusations about Mercor's business in China.",
+      "zh": "谷歌可能暂停了与数据标签初创公司 Mercor 的合作\nZXQSEPZXQ\n该消息表面上与对美科在中国业务的指控无关。"
+    },
+    "b2f3b7d4492adfbcd52cdfaad19b918272bdb3593b45c1b9529d09722652f268": {
+      "source": "Researchers derailed AI cyberattacks with video games\nZXQSEPZXQ\nSecurity firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers le…",
+      "zh": "研究人员通过视频游戏阻止人工智能网络攻击\nZXQSEPZXQ\n安全公司 Tracebit 证明，在某些情况下，视频游戏可能会分散负责执行网络攻击的人工智能代理的注意力。在实验环境中，研究人员要求多个代理对易受攻击的 AWS 环境进行安全评估。但研究人员发现..."
+    },
+    "4254d27cdad2f6367657989dab0d1aba95398c2d11cfd94d0cce99e6f6a14650": {
+      "source": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers\nZXQSEPZXQ\nFormer OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "zh": "前 OpenAI 和 Anthropic 安全内部人士求助立法者限制前雇主\nZXQSEPZXQ\n前 OpenAI 和 Anthropic 安全员工正在推动立法以减缓前沿人工智能的发展，理由是担心实验室内部的竞争压力削弱了确保人工智能安全的努力。"
+    },
+    "d2aaf5260af5cd85d510e796c2a0a8e4ba79407f206021934b24eb23dd5e6ae3": {
+      "source": "OpenAI reportedly sees major revenue slowdown\nZXQSEPZXQ\nOpenAI reportedly missed most of its revenue targets in November.",
+      "zh": "据报道 OpenAI 收入大幅放缓\nZXQSEPZXQ\n据报道，OpenAI 未能实现 11 月份的大部分收入目标。"
+    },
+    "9605aa3a5c64d4351907502346841c43320740acb9894e32f54f8a67da79788e": {
+      "source": "OpenAI’s new water and power numbers are missing the big picture\nZXQSEPZXQ\nOpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours…",
+      "zh": "OpenAI的新水电数据缺乏大局观\nZXQSEPZXQ\nOpenAI 用芝麻籽和观看电视的秒数来衡量其对环境的影响，而不是数据中心在社区中实际占用的费用。在本周发布的新技术报告和博客文章中，OpenAI 透露，单个 ChatGPT 查询使用的中位数为 0.33 瓦时……"
     }
   }
 }
