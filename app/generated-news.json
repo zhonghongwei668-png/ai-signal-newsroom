@@ -1,9 +1,9 @@
 {
   "boardMeta": {
-    "generatedAt": "2026-12-16 23:51",
+    "generatedAt": "2026-12-16 23:54",
     "date": "2026年12月16日 · 星期三",
     "edition": "夜间版",
-    "window": "北京时间今日 00:00 至 23:51",
+    "window": "北京时间今日 00:00 至 23:54",
     "nextUpdate": "下一轮 00:15 自动更新"
   },
   "newsItems": [
@@ -19,7 +19,7 @@
       "source": "IT之家",
       "sourceUrl": "https://www.ithome.com/1/043/165.htm",
       "publishedAt": "23:12",
-      "relativeTime": "39 分钟前"
+      "relativeTime": "41 分钟前"
     },
     {
       "id": "389fc7a5346d34",
@@ -33,7 +33,7 @@
       "source": "TechCrunch AI",
       "sourceUrl": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
       "publishedAt": "23:34",
-      "relativeTime": "17 分钟前",
+      "relativeTime": "20 分钟前",
       "titleZh": "在 $18B 结算后，Meta 增加了青少年安全功能，包括 15 分钟休息提醒",
       "summaryZh": "从明年开始，Meta 还将限制青少年在 Instagram 和 Facebook 上的使用时间不得超过两个小时。"
     },
@@ -95,7 +95,7 @@
       "source": "The Verge AI",
       "sourceUrl": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
       "publishedAt": "23:45",
-      "relativeTime": "6 分钟前",
+      "relativeTime": "8 分钟前",
       "titleZh": "Photoshop 和 Lightroom 将允许您禁用生成式 AI",
       "summaryZh": "在越来越多地将生成式人工智能塞进其创意云应用程序后，Adobe 现在让用户能够完全阻止它们。该公司正在推出一种新设置，从 Photoshop 和 Lightroom 开始，关闭“Creative Cloud 中的所有生成式 AI 功能”……"
     },
@@ -162,6 +162,20 @@
       "relativeTime": "3 小时前"
     },
     {
+      "id": "08853dfd131a61",
+      "level": "重要",
+      "region": "国内",
+      "category": "产品动态",
+      "verification": "媒体报道",
+      "title": "将树莓派 5 变身迷你 NAS：Pironman 5 Ultra 机箱发布",
+      "summary": "IT之家 12 月 16 日消息，一款名为 Pironman 5 Ultra 的树莓派 5 专用机箱最近在海外发布，该产品可将树莓派 5 化身成迷你 NAS 或入门级 AI 工作站。 据介绍， 这款机型正面配备两颗 RGB 风扇 ，可配合铝制散热器让树莓派 5 工作得更加稳定。内置两个 M.2 SSD 插槽，可以扩展树莓派 5 的存储空间。 同时， 该设备还带有 2000mAh 备用电池 ， 可作为 UPS（不间断电源）使用 。其正面还带有 0.96 英寸 OLED 小屏，用于显示树莓派 5 的 CPU 温度、内存占用率。机箱内附带立体声扬声器、两个…",
+      "whyItMatters": "新产品与功能展示了 AI 能力进入实际工作流的最新路径。",
+      "source": "IT之家",
+      "sourceUrl": "https://www.ithome.com/1/043/181.htm",
+      "publishedAt": "23:40",
+      "relativeTime": "13 分钟前"
+    },
+    {
       "id": "771fbf9d85b5f9",
       "level": "重要",
       "region": "国内",
@@ -187,7 +201,7 @@
       "source": "IT之家",
       "sourceUrl": "https://www.ithome.com/1/043/164.htm",
       "publishedAt": "23:01",
-      "relativeTime": "49 分钟前"
+      "relativeTime": "52 分钟前"
     },
     {
       "id": "3c077a69586554",
@@ -245,7 +259,7 @@
       "source": "雷锋网",
       "sourceUrl": "https://www.leiphone.com/category/ai/8mvwMwimIPfsadho.html",
       "publishedAt": "17:52",
-      "relativeTime": "5 小时前"
+      "relativeTime": "6 小时前"
     },
     {
       "id": "2f279a402a3dcd",
@@ -305,21 +319,7 @@
       "source": "IT之家",
       "sourceUrl": "https://www.ithome.com/1/043/180.htm",
       "publishedAt": "23:32",
-      "relativeTime": "18 分钟前"
-    },
-    {
-      "id": "e8bd252e034e94",
-      "level": "关注",
-      "region": "国内",
-      "category": "芯片算力",
-      "verification": "媒体报道",
-      "title": "单请求 1321 Token/s，清程极智首发华为昇腾 950DT + DeepSeek-V4.1-Flash 超高速推理方案",
-      "summary": "IT之家 12 月 16 日消息，华为昇腾官方今日宣布，清程极智联合昇腾发布基于昇腾 950DT 的 DeepSeek 超高速推理方案。 该方案在一台搭载 8 张昇腾 950DT 加速卡的服务器上部署 DeepSeek-V4.1-Flash 大模型，面向单用户单请求提供推理服务。 清程极智称，在文本生成场景下输出速度最高可达 1321 Token/s，在面向智能体任务的 AgentX 测试中平均输出速度为 843 Token/s，刷新国内算力运行数千亿参数旗舰大模型的单请求生成速度记录。 国内算力优化多聚焦 Prefill 预填充阶段，Decode 解…",
-      "whyItMatters": "算力供给、能效与成本决定模型能否稳定地走向规模化应用。",
-      "source": "IT之家",
-      "sourceUrl": "https://www.ithome.com/1/043/130.htm",
-      "publishedAt": "20:22",
-      "relativeTime": "3 小时前"
+      "relativeTime": "21 分钟前"
     },
     {
       "id": "07895c5580e4c6",
@@ -379,7 +379,7 @@
       "source": "雷锋网",
       "sourceUrl": "https://www.leiphone.com/category/ai/TyZOGf8KhOrylF7M.html",
       "publishedAt": "17:54",
-      "relativeTime": "5 小时前"
+      "relativeTime": "6 小时前"
     },
     {
       "id": "5500f52ec2791f",
@@ -393,7 +393,7 @@
       "source": "雷锋网",
       "sourceUrl": "https://www.leiphone.com/category/ai/6R0ORRrriLpOVrwG.html",
       "publishedAt": "17:53",
-      "relativeTime": "5 小时前"
+      "relativeTime": "6 小时前"
     },
     {
       "id": "d6ce4c945801fc",
@@ -543,7 +543,7 @@
       "source": "OpenAI GitHub Releases",
       "sourceUrl": "https://github.com/openai/openai-python/releases/tag/v3.71.0",
       "publishedAt": "14:52",
-      "relativeTime": "8 小时前",
+      "relativeTime": "9 小时前",
       "summaryZh": "3.71.0 (2026-12-16) 功能 api：管理组织 webhook 端点 (#4431) (4084de6) 错误修复 api：请求文档中正确的模型选择 (#4428) (d0aebdd) 琐事 api：澄清转录更新何时禁用转弯检测 (#4430) (aa3cbbc)"
     },
     {
@@ -574,7 +574,7 @@
       "source": "Google DeepMind",
       "sourceUrl": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
       "publishedAt": "01:53",
-      "relativeTime": "21 小时前",
+      "relativeTime": "22 小时前",
       "titleZh": "Gemini 4 如何帮助科学家加速他们的研究",
       "summaryZh": "Gemini 4如何帮助科学家加速他们的研究。"
     },
@@ -623,6 +623,6 @@
   "scanStats": {
     "configuredSources": 19,
     "successfulSources": 18,
-    "candidateCount": 143
+    "candidateCount": 144
   }
 }
