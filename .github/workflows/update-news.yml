@@ -74,7 +74,20 @@ jobs:
             echo "News snapshot is unchanged."
           else
             git commit -m "chore: refresh AI news"
-            git push
+            # 并发运行（如重复 dispatch）可能已推进 main：push 被拒时 rebase 到最新再重试
+            pushed=false
+            for attempt in 1 2 3; do
+              if git push; then
+                pushed=true
+                break
+              fi
+              echo "Push rejected (attempt $attempt), rebasing onto origin/main..."
+              git pull --rebase -X theirs origin main
+            done
+            if [ "$pushed" != "true" ]; then
+              echo "Failed to push refreshed snapshot after 3 attempts" >&2
+              exit 1
+            fi
           fi
 
       - name: Configure GitHub Pages
