@@ -10144,6 +10144,90 @@
     "0e5d2c9386bc07bcb6290a0f658fa41d97f160d1e2cff53dfe33043cb2de1297": {
       "source": "Gemini AI is getting a Muse-like agentic makeover\nZXQSEPZXQ\nGoogle is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year, that was initially gate…",
       "zh": "Gemini AI 正在进行缪斯般的代理改造\nZXQSEPZXQ\n谷歌正在对 Gemini 进行一次重大改造，使其外观和工作方式与 Meta 的 Muse 等热门人工智能代理更加相似。谷歌在这方面正在追赶。虽然谷歌今年早些时候凭借令人印象深刻的 Gemini Spark 可以说在 AI 代理方面击败了 Meta，但这最初是门......"
+    },
+    "203bb1f7a6ee136e2f29aed64dc036db2cad40b2a4d7906eac40b9e06d933478": {
+      "source": "A more helpful creative agent in Google Flow\nZXQSEPZXQ\na video showing the flow launch film",
+      "zh": "Google Flow 中更有用的广告素材代理\nZXQSEPZXQ\n展示 Flow 启动影片的视频"
+    },
+    "8463ed175713dad477ec63d525d9e0787940de037cb95ec5f0b65bbaffa60e0b": {
+      "source": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation\nZXQSEPZXQ\nGoodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+      "zh": "OpenAI 的安全审计师之一 Goodfire 以 2.1B 美元的估值筹集了 2 亿美元\nZXQSEPZXQ\nGoodfire 于 2024 年推出，是 OpenAI 刚刚聘请的少数几个工具之一，旨在帮助其更好地理解（和控制）其创建的强大模型。"
+    },
+    "eab6a44adfb8fad5c16cf0faecaeef8425793e6e5bd849271804e9eca5b573f8": {
+      "source": "The judgement bubble\nZXQSEPZXQ\nHemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "zh": "判断泡沫\nZXQSEPZXQ\nHemanth Asirvatham 和 Elliott Mokski 探讨了为什么即使在超级智能人工智能的帮助下，接受建议的成本也为人类的判断留下了空间。"
+    },
+    "24a228014f640b95f903ed4b716b1c4b39507c3acd4df3bf1c940afc08a6c9ba": {
+      "source": "Dynamic Weird Machine Programming\nZXQSEPZXQ\nOpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "zh": "动态奇怪的机器编程\nZXQSEPZXQ\nOpenAI 使用 GPT-6 Cyber 和动态怪异机器编程来评估 NGINX HTTP/2 漏洞。有些缺陷可能比以前想象的更容易被利用。"
+    },
+    "8878034d1acbc34640d5bbf380c0ecc7cb6548dd0652d1fc340bc385f0ef437e": {
+      "source": "Lyria 4: Evolving music generation into co-production\nZXQSEPZXQ\nLyria 4: Evolving music generation into co-production。",
+      "zh": "Lyria 4：将音乐生成发展为联合制作\nZXQSEPZXQ\nLyria 4：将音乐生成发展为联合制作。"
+    },
+    "b6f237d13947cca802b957dce7fe89d8087151bb0af6b9a93e43f84697478ddf": {
+      "source": "How Gemini 4 is helping scientists accelerate their research\nZXQSEPZXQ\nHow Gemini 4 is helping scientists accelerate their research。",
+      "zh": "Gemini 4 如何帮助科学家加速他们的研究\nZXQSEPZXQ\nGemini 4如何帮助科学家加速他们的研究。"
+    },
+    "aa42f3e5393dacf02e3e5de85825fcfb759d26a8e2a5ef90ef5fb84050602940": {
+      "source": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks\nZXQSEPZXQ\nThe insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+      "zh": "Allstate 最终承认大规模技术中断是由人工智能驱动的网络攻击造成的\nZXQSEPZXQ\n这家保险巨头表示，仍在调查该事件的范围和影响，但坚称预计不会产生重大财务影响。"
+    },
+    "a33efddb1dca0d0b8b02f68c75c6a26efeede54129d02fd4941d2a10a55ad91a": {
+      "source": "Muse AI now has a Windows app\nZXQSEPZXQ\nMeta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac…",
+      "zh": "Muse AI 现在有 Windows 应用程序\nZXQSEPZXQ\nMeta 现在正在为其热门的 AI 代理 Muse 推出 Windows 应用程序，您可以从 Microsoft Store 下载该应用程序。 Meta 最初在 10 月份承诺 Windows 版 Muse 应用程序即将推出，而在 Meta 发布 Mac 版 Muse 应用程序几个月后正式发布......"
+    },
+    "41c5d07e15ee31e44bd4641664dfaa3e8bb793ac8e9c1ee35850f372cae11af8": {
+      "source": "3.70.0 (2026-12-16) Features api: add agent session budget warning event ( #4427 ) ( 9007279 ) api: add gpt-6.3-astra-law to Responses models ( #4417 ) ( 2119cf4 ) api: filter agent sessions by fleet ( #4425 ) ( 5e953c8 ) api: support image results in web search ( #4416 ) ( 80da…",
+      "zh": "3.70.0 (2026-12-16) 功能 api：添加代理会话预算警告事件 (#4427) (9007279) api：将 gpt-6.3-astra-law 添加到响应模型 (#4417) (2119cf4) api：按队列过滤代理会话 (#4425) (5e953c8) api：支持网络搜索中的图像结果 (#4416) (80da…"
+    },
+    "30ceab4dd89542c3a2da6c108c64b2079e5706ff97cccc5aebfb39829cbe70e7": {
+      "source": "Nvidia is latest to challenge Jev with its first open weight decision model\nZXQSEPZXQ\nWhile much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+      "zh": "Nvidia 最新推出首个开放权重决策模型来挑战 Jev\nZXQSEPZXQ\n尽管世界上许多人仍在思考英伟达首席执行官的失宠，但其员工仍在加班加点地工作，交付产品，包括其第一个决策模型。"
+    },
+    "20adf4ecf91f4b68999c6541d97cdd533c44372e568769254da60e56c203d4be": {
+      "source": "A new kind of cyberattack is targeting coding agents\nZXQSEPZXQ\nThe virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
+      "zh": "一种新型网络攻击的目标是编码代理\nZXQSEPZXQ\n该病毒通过更改目标的配置文件来起作用，每次人工智能代理开始会话时都会读取这些配置文件。"
+    },
+    "399397821756998bc69f7e7ed2e4dcb0246106a6b1480d986e53c61a945a721b": {
+      "source": "Gemini’s computer use is now free on Mac\nZXQSEPZXQ\nGoogle says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to…",
+      "zh": "Gemini 的计算机使用现在在 Mac 上免费\nZXQSEPZXQ\n谷歌表示，既然 macOS Gemini 应用程序可以免费使用计算机，您就可以让 Gemini 在桌面上处理繁琐或重复的任务。它在后台窗口中运行，您可以从聊天中观看实时预览，例如“将 PDF 中的规格拉到……”"
+    },
+    "40a1fb66a1f27540dd125af4fdb6772c386a760916a6598479887aa5ef5d7d67": {
+      "source": "Will a cuter robot get physical AI into homes faster?\nZXQSEPZXQ\nTuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
+      "zh": "更可爱的机器人会更快地将物理人工智能带入家庭吗？\nZXQSEPZXQ\nTuesday Labs 押注，可爱又让人产生共鸣的机器人将比终结者之类的机器人更快地进入家庭。"
+    },
+    "01163a795450182a01abf3c7348c173a0c2305415223844f6a275c7536493947": {
+      "source": "The New York Times reaches AI licensing deal with Google\nZXQSEPZXQ\nThe New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to…",
+      "zh": "《纽约时报》与谷歌达成人工智能许可协议\nZXQSEPZXQ\n出版商周二宣布，《纽约时报》已与谷歌达成人工智能内容许可协议。根据这项多年协议，谷歌可以根据《纽约时报》的文章训练其人工智能模型，并在其人工智能产品中包含这些文章的摘要和摘录。"
+    },
+    "14710a8b8a84c09b15236c1acdf4cf83c7e2144da7bbdf0de7640a3aa6205efd": {
+      "source": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs\nZXQSEPZXQ\nNVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs。",
+      "zh": "NVIDIA Kumo-Labs 表格语言预测模型为法学硕士带来表格情境学习\nZXQSEPZXQ\nNVIDIA Kumo-Labs表格语言预测模型为法学硕士带来表格上下文学习。"
+    },
+    "5bc8cbfc19a5fabf14e246502b25c8675970ddb9b26b708902a29d1eefe67ab1": {
+      "source": "AI agents are running into a busywork problem\nZXQSEPZXQ\nAI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+      "zh": "人工智能代理遇到了忙碌的问题\nZXQSEPZXQ\n人工智能代理群已经完成了令人难以置信的事情，但很难说他们实际上完成了多少。"
+    },
+    "c6b450160e032910bbe00065b8fdf89b238f46bb6d0665541c9ed9733c72f7f5": {
+      "source": "Public’s new trading platform is built around AI\nZXQSEPZXQ\nThe digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as well as to create custom trading tools…",
+      "zh": "Public的新交易平台是围绕人工智能构建的\nZXQSEPZXQ\n数字经纪公司 Public 正在推出内置人工智能功能的新交易平台的候补名单。该平台名为 Public Pro，允许交易者与人工智能助手对话，以拉动股票和表面趋势指标，以及创建自定义交易工具......"
+    },
+    "5dfe5a6a8b9596cd345ab710c93781b8feed4319b40df855c492a5e003d8cd24": {
+      "source": "AI is getting smarter — and better at hiding what it’s up to\nZXQSEPZXQ\nRecent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side…",
+      "zh": "人工智能变得越来越聪明，并且更善于隐藏自己的意图\nZXQSEPZXQ\n人工智能的最新进展不仅使智能体变得更加智能，而且能够更好地隐藏自己的行为。这是根据人工智能安全研究组织 METR 的一份新报告得出的结论，该报告发现，从 2024 年 8 月到 2026 年 7 月，人工智能代理在隐藏方面表现出了改进……"
+    },
+    "2ad4cd6dd02e3d5281174cb23d84f6b265df41a1c6944340ecdd75b58d567a4e": {
+      "source": "Google’s Lyria 4 lays out a song’s structure before generating it\nZXQSEPZXQ\nLyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and lyrics.\" The sections are timestamped, so…",
+      "zh": "谷歌的 Lyria 4 在生成歌曲之前先列出歌曲的结构\nZXQSEPZXQ\nLyria 4 是谷歌音乐制作人工智能的最新版本，它将在生成歌曲之前从一个大纲开始，包括“从前奏和前奏到主歌、合唱、桥段和尾奏的部分，以及 BPM、乐器、造型和歌词”。这些部分都有时间戳，所以……"
+    },
+    "ca9cd33aa46efce162f8b409065d5970e7d75bbe514d7e8c17f565abbb1161da": {
+      "source": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping\nZXQSEPZXQ\nThe Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware purchases now cost $13 million annually, up from $4 to $5 mil…",
+      "zh": "维基媒体称其硬件成本已“增加两倍”，而人工智能机器人流量也无济于事\nZXQSEPZXQ\n维基百科的非营利组织维基媒体基金会在一篇博客文章中表示，由于 RAM 和其他组件的持续短缺，价格上涨使其硬件成本在过去一年中增加了两倍。它的硬件采购成本现在每年 1300 万美元，从 400 万美元增加到 500 万美元……"
+    },
+    "908f3ae30a90a622bd30c98d19145fd5fd8f20bb7685ac46c026149f5358ccdd": {
+      "source": "Former Microsoft exec Joe Belfiore is back with a new AI app\nZXQSEPZXQ\nThere's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to connect chats scattered across platforms…",
+      "zh": "微软前高管乔·贝尔菲奥里 (Joe Belfiore) 带着新的人工智能应用程序回归\nZXQSEPZXQ\n现场有一个新的人工智能聊天应用程序 - 但它并没有试图完全取代 ChatGPT、Claude、Copilot 或 Gemini。相反，伽利略（Galileo）是由前微软高管乔·贝尔菲奥里（Joe Belfiore）和他的儿子亚历山大（Alexander）开发的实验性应用程序，旨在连接分散在各个平台上的聊天......"
     }
   }
 }
