@@ -1,9 +1,9 @@
 {
   "boardMeta": {
-    "generatedAt": "2026-12-16 23:45",
+    "generatedAt": "2026-12-16 23:51",
     "date": "2026年12月16日 · 星期三",
     "edition": "夜间版",
-    "window": "北京时间今日 00:00 至 23:45",
+    "window": "北京时间今日 00:00 至 23:51",
     "nextUpdate": "下一轮 00:15 自动更新"
   },
   "newsItems": [
@@ -19,7 +19,7 @@
       "source": "IT之家",
       "sourceUrl": "https://www.ithome.com/1/043/165.htm",
       "publishedAt": "23:12",
-      "relativeTime": "33 分钟前"
+      "relativeTime": "39 分钟前"
     },
     {
       "id": "389fc7a5346d34",
@@ -33,7 +33,7 @@
       "source": "TechCrunch AI",
       "sourceUrl": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
       "publishedAt": "23:34",
-      "relativeTime": "11 分钟前",
+      "relativeTime": "17 分钟前",
       "titleZh": "在 $18B 结算后，Meta 增加了青少年安全功能，包括 15 分钟休息提醒",
       "summaryZh": "从明年开始，Meta 还将限制青少年在 Instagram 和 Facebook 上的使用时间不得超过两个小时。"
     },
@@ -84,6 +84,22 @@
       "summaryZh": "互联网从未如此繁忙，但同时又让人感到非常孤独。这可能是因为机器人的数量首次超过人类。这是全球互联网公司 Cloudflare 最新年度审查的主要发现，Cloudflare 是一家……"
     },
     {
+      "id": "abd11cb3bd40f8",
+      "level": "重要",
+      "region": "海外",
+      "category": "产品动态",
+      "verification": "媒体报道",
+      "title": "Photoshop and Lightroom will let you disable generative AI",
+      "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in…",
+      "whyItMatters": "新产品与功能展示了 AI 能力进入实际工作流的最新路径。",
+      "source": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+      "publishedAt": "23:45",
+      "relativeTime": "6 分钟前",
+      "titleZh": "Photoshop 和 Lightroom 将允许您禁用生成式 AI",
+      "summaryZh": "在越来越多地将生成式人工智能塞进其创意云应用程序后，Adobe 现在让用户能够完全阻止它们。该公司正在推出一种新设置，从 Photoshop 和 Lightroom 开始，关闭“Creative Cloud 中的所有生成式 AI 功能”……"
+    },
+    {
       "id": "e5d3209b734851",
       "level": "重要",
       "region": "海外",
@@ -116,22 +132,6 @@
       "summaryZh": "Hugging Face备忘录系列。"
     },
     {
-      "id": "df2fb08c2cf308",
-      "level": "重要",
-      "region": "海外",
-      "category": "产品动态",
-      "verification": "媒体报道",
-      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-      "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
-      "whyItMatters": "新产品与功能展示了 AI 能力进入实际工作流的最新路径。",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-      "publishedAt": "22:00",
-      "relativeTime": "1 小时前",
-      "titleZh": "Adobe 将允许 Photoshop 和 Lightroom 用户关闭生成式 AI",
-      "summaryZh": "Adobe 的新设置将关闭生成填充等功能。此举是在摄影师对人工智能编辑工具的投诉以及对其图像真实性的担忧之后做出的。"
-    },
-    {
       "id": "466db88afb3233",
       "level": "重要",
       "region": "海外",
@@ -159,7 +159,7 @@
       "source": "IT之家",
       "sourceUrl": "https://www.ithome.com/1/043/137.htm",
       "publishedAt": "20:45",
-      "relativeTime": "2 小时前"
+      "relativeTime": "3 小时前"
     },
     {
       "id": "771fbf9d85b5f9",
@@ -187,7 +187,21 @@
       "source": "IT之家",
       "sourceUrl": "https://www.ithome.com/1/043/164.htm",
       "publishedAt": "23:01",
-      "relativeTime": "43 分钟前"
+      "relativeTime": "49 分钟前"
+    },
+    {
+      "id": "3c077a69586554",
+      "level": "重要",
+      "region": "国内",
+      "category": "产品动态",
+      "verification": "媒体报道",
+      "title": "Adobe 推出“一键关闭生成式 AI”功能，支持 Lightroom、Photoshop",
+      "summary": "IT之家 12 月 16 日消息，Adobe 今天宣布向 Lightroom、Photoshop 等 Creative Cloud 应用推送更新，允许用户一键关闭应用内的所有生成式 AI 功能。本月初， 《纽约时报》曾要求旗下自由摄影师避免使用新版 Photoshop 2027 ，担忧部分 AI 功能影响新闻照片真实性。 据IT之家了解，该功能支持 Photoshop 网页版 / 桌面版、Lightroom Classic 以及 Lightroom 网页版 / 桌面版，用户需将软件更新至 Photoshop 28.1、Lightroom Classic…",
+      "whyItMatters": "新产品与功能展示了 AI 能力进入实际工作流的最新路径。",
+      "source": "IT之家",
+      "sourceUrl": "https://www.ithome.com/1/043/160.htm",
+      "publishedAt": "22:45",
+      "relativeTime": "1 小时前"
     },
     {
       "id": "36bbd8ef7e7a17",
@@ -291,7 +305,7 @@
       "source": "IT之家",
       "sourceUrl": "https://www.ithome.com/1/043/180.htm",
       "publishedAt": "23:32",
-      "relativeTime": "12 分钟前"
+      "relativeTime": "18 分钟前"
     },
     {
       "id": "e8bd252e034e94",
@@ -306,20 +320,6 @@
       "sourceUrl": "https://www.ithome.com/1/043/130.htm",
       "publishedAt": "20:22",
       "relativeTime": "3 小时前"
-    },
-    {
-      "id": "05f303c78556bf",
-      "level": "关注",
-      "region": "国内",
-      "category": "大模型",
-      "verification": "媒体报道",
-      "title": "谷歌 Android 18 系统有望向第三方 AI 助手开放“圈选搜索”、应用控制等功能",
-      "summary": "IT之家 12 月 16 日消息，据科技媒体 Android Authority 报道，谷歌有望在 Android 18 系统中，向第三方 AI 助手开放更多系统级权限， 让 OpenAI、Anthropic 等竞争对手也能用上 Gemini 目前独享的一些特性 。 该媒体在分析 Android 18 Beta 1 系统代码时，发现了两个尚未启用的系统角色：“默认屏幕捕获应用”“AI 助手”。前者工作方式类似谷歌的“圈选搜索”，允许用户选中屏幕上的部分内容并发送至指定应用。后者允许多个应用同时获得多个权限，包含在其他应用上层显示内容、读取助手搜索数据等…",
-      "whyItMatters": "基础模型能力、价格和开放策略的变化，会迅速传导到整个应用生态。",
-      "source": "IT之家",
-      "sourceUrl": "https://www.ithome.com/1/043/166.htm",
-      "publishedAt": "23:16",
-      "relativeTime": "28 分钟前"
     },
     {
       "id": "07895c5580e4c6",
@@ -407,7 +407,7 @@
       "source": "雷锋网",
       "sourceUrl": "https://www.leiphone.com/category/ai/zQAjSeeo6gglippn.html",
       "publishedAt": "17:49",
-      "relativeTime": "5 小时前"
+      "relativeTime": "6 小时前"
     },
     {
       "id": "797019ed955bed",
@@ -421,7 +421,7 @@
       "source": "雷锋网",
       "sourceUrl": "https://www.leiphone.com/category/chips/KsCaJ628OW9SqV26.html",
       "publishedAt": "17:48",
-      "relativeTime": "5 小时前"
+      "relativeTime": "6 小时前"
     },
     {
       "id": "da0fdfa970b48f",
@@ -606,7 +606,7 @@
       "source": "TechCrunch AI",
       "sourceUrl": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
       "publishedAt": "07:48",
-      "relativeTime": "15 小时前",
+      "relativeTime": "16 小时前",
       "titleZh": "Allstate 最终承认大规模技术中断是由人工智能驱动的网络攻击造成的",
       "summaryZh": "这家保险巨头表示，仍在调查该事件的范围和影响，但坚称预计不会产生重大财务影响。"
     }
