@@ -3,9 +3,8 @@ name: Update AI news and deploy Pages
 on:
   push:
     branches: [main]
-  schedule:
-    # 00:15, 08:15 and 16:15 in Asia/Shanghai (UTC+8).
-    - cron: "15 0,8,16 * * *"
+  # 定时触发由 Cloudflare Worker「ai-news-scheduler」精确派发（每天香港 00:15 / 08:15 / 16:15），
+  # 此处不再使用 GitHub schedule（会漂移/降频）。Worker 通过 workflow_dispatch 触发。
   workflow_dispatch:
 
 permissions:
@@ -22,7 +21,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment_retry.outputs.page_url }}
 
     steps:
       - name: Check out repository
@@ -88,4 +87,12 @@ jobs:
 
       - name: Deploy to GitHub Pages
         id: deployment
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+
+      # GitHub Pages 部署偶发「No artifacts named "github-pages" were found」
+      # （artifact 已上传成功、deploy 步骤瞬时丢失）——失败时自动重试一次。
+      - name: Retry deploy to GitHub Pages
+        id: deployment_retry
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4

@@ -1,6 +1,6 @@
 # AI Signal Newsroom
 
-一个自动更新的国内外 AI 新闻看板。GitHub Actions 每 8 小时抓取 RSS、Atom、GitHub Releases 和 arXiv，按北京时间筛选当天内容，去重后发布到 GitHub Pages。
+一个自动更新的国内外 AI 新闻看板。由 Cloudflare Worker 每天定时触发 GitHub Actions 抓取 RSS、Atom、GitHub Releases 和 arXiv，按北京时间筛选当天内容，去重后发布到 GitHub Pages。
 
 ## 在线地址
 
@@ -8,7 +8,7 @@
 
 ## 自动化流程
 
-工作流位于 `.github/workflows/update-news.yml`，在北京时间每天 `00:15`、`08:15`、`16:15` 自动运行，也支持在 GitHub Actions 页面手动触发。
+工作流位于 `.github/workflows/update-news.yml`，由 Cloudflare Worker `ai-news-scheduler`（cron `15 0,8,16 * * *` UTC = 北京时间 `00:15`、`08:15`、`16:15`）通过 `workflow_dispatch` 准时触发，也支持在 GitHub Actions 页面手动触发。原先依赖的 GitHub 原生 `schedule` 会漂移/降频（实际每天只跑 1–2 次且时间乱漂），已移除。
 
 每次运行会：
 
