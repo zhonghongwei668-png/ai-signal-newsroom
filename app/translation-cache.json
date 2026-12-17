@@ -10344,6 +10344,42 @@
     "ff216812f737e18414c433e86792b6edf0352a5cfab285b46be684479f767ca2": {
       "source": "Features api: add IAM user and root user caller types for Amazon Bedrock api: add plugin IDs to organization plugin analytics api: add support for telemetry destinations outside beta api: remove deprecated fields from beta telemetry destinations The beta telemetry destinations r…",
       "zh": "功能 api：为 Amazon Bedrock 添加 IAM 用户和根用户调用者类型 api：向组织添加插件 ID 插件分析 api：添加对 beta 之外的遥测目标的支持 api：从 beta 遥测目标中删除已弃用的字段 beta 遥测目标 r…"
+    },
+    "edc040fd38a609dfd13c51f9e754050d508de2c5d9a0d07fc3da97b3478f2852": {
+      "source": "How Higgsfield built a fast-growing business around AI video\nZXQSEPZXQ\nHiggsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+      "zh": "Higgsfield 如何围绕 AI 视频打造快速增长的业务\nZXQSEPZXQ\nHiggsfield 的联合创始人解释了是什么推动了这家人工智能视频初创公司的快速增长，以及它如何保持领先于竞争对手的目标。"
+    },
+    "3f7ff72a894bc14adbee0fc0838f641429f00d3fe3fab666a3d97819948786b3": {
+      "source": "Meta’s Muse can now make images and videos, so brace for holiday AI slop\nZXQSEPZXQ\nUsers of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+      "zh": "Meta 的 Muse 现在可以制作图像和视频，因此请做好迎接假期 AI 衰退的准备\nZXQSEPZXQ\nMeta 的 Muse 代理的用户现在可以生成图像和视频，并在社交媒体巨头的各种应用程序之间共享它们。"
+    },
+    "fec41662716429f48e038f6775778e6a45db1ee7d369a6e60d125ce9f83ecf2a": {
+      "source": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive\nZXQSEPZXQ\nSworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+      "zh": "前人工智能研究人员声称 OpenAI 和 Anthropic 弯曲安全标准以保持竞争力\nZXQSEPZXQ\n前 OpenAI 和 Anthropic 研究人员的宣誓声明提出了商业压力、员工经济激励和激烈竞争是否会削弱公司监管自身人工智能安全实践的能力的问题。"
+    },
+    "2fb3fa66cc9d575061197cc21bd0a67810dd1501eb6f0f0e5a7a5b3027fc1419": {
+      "source": "State AGs say they don’t need new laws to rein in frontier AI\nZXQSEPZXQ\nFour state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+      "zh": "各州总检察长表示，他们不需要新的法律来控制前沿人工智能\nZXQSEPZXQ\n四名州总检察长正在援引长期存在的疏忽、公害和其他法律来阻止潜在危险的前沿人工智能开发，而不是等待立法者通过新的安全立法。"
+    },
+    "d1eb6ec10cf57deccb60e81974710f51a8c7ede364c67633be36d87b2fa25244": {
+      "source": "MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning\nZXQSEPZXQ\nWeb agents automate complex online workflows by directly operating a web browser. The strongest agents today are built on proprietary models behind closed APIs, and the few open alternatives do not release the full details of their training procedures, leaving practitioners with…",
+      "zh": "MolmoWeb2：通过强化学习推进开放式视觉网络代理\nZXQSEPZXQ\nWeb 代理通过直接操作 Web 浏览器来自动化复杂的在线工作流程。当今最强大的代理是建立在封闭 API 背后的专有模型之上的，少数开放替代方案不会发布其培训程序的完整细节，从而使从业者......"
+    },
+    "20f8256eb2150ac10ab1f3644acbb801038e553a527c1220be26e3b5a8905edb": {
+      "source": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis\nZXQSEPZXQ\nThe variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained representations mitigates this tension. We further argu…",
+      "zh": "嘈杂的潜在语义很重要：推动多模态合成的 VAE 的重构扩散性前沿\nZXQSEPZXQ\n变分自动编码器（VAE）是潜在扩散模型的核心组成部分，人们普遍认为它遇到了重建-扩散性困境。最近的工作表明，将其干净的潜在特征与预训练的表示相结合可以缓解这种紧张关系。我们进一步论证..."
+    },
+    "aa1e3dc4962030f7c6b27251abc59e8fab0a0a1e2dd0c8041a1a93de39fabc57": {
+      "source": "Sampling a Language Model by Perturbing Its Weights\nZXQSEPZXQ\nLanguage models do not have to be sampled in token space alone. They can also be sampled in weight space. Sampling from a language model usually means drawing tokens from its output distribution while the weights stay fixed. We instead do the reverse: we perturb the weights of a…",
+      "zh": "通过扰动权重对语言模型进行采样\nZXQSEPZXQ\n语言模型不必单独在标记空间中采样。它们也可以在权重空间中采样。从语言模型中采样通常意味着从其输出分布中提取标记，同时权重保持固定。相反，我们做相反的事情：我们扰动......的权重"
+    },
+    "c0a2f628182d3e96ce922145f5f89689d97d26d6e68882407b728cd7a22c8ba9": {
+      "source": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation\nZXQSEPZXQ\nHumans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receiving its task instruction. In this setting, the current observation alone is insuf…",
+      "zh": "MOSAIC：后期机器人操作基准测试\nZXQSEPZXQ\n人们经常经历日常事件而不知道稍后的请求将需要哪些细节。受此启发，我们制定了后期绑定操作，即机器人在接收任务指令之前收集经验。在这种情况下，仅凭当前的观察是不够的……"
+    },
+    "0afc0ced7abd7adb5c61f954dcd6d17b6e0f550ce411db0ff89d3717c1d1622a": {
+      "source": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems\nZXQSEPZXQ\nIn music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems separate a given mixture considering a four-stem convention: drums, bass, vocals…",
+      "zh": "DeFormer：基于潜在的音乐源分离超越四个茎\nZXQSEPZXQ\n在音乐源分离中，我们的目标是将立体声音乐录音分解为一组单独的音轨，每个音轨隔离一个特定的乐器或一组乐器。目前，大多数系统会考虑四干约定来分离给定的混合物：鼓、贝斯、人声……"
     }
   }
 }
