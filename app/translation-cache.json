@@ -10508,6 +10508,46 @@
     "5c79ffde4ef4bb1e96da140945c4c90031b1a5e9eb1117a498bfa1023b111ff3": {
       "source": "A Kill Switch for AI Chips Is a Security Nightmare\nZXQSEPZXQ\nThe US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
       "zh": "人工智能芯片的终止开关是一场安全噩梦\nZXQSEPZXQ\n美国政府正在考虑一项强制规定，如果人工智能芯片进入黑名单地区，就会对其进行封锁。安全专家（和 Nvidia）讨厌这个想法。"
+    },
+    "e51a3e0a436e21265770601adf54c8c08046ab0a7214dd6b0c83698a0f0c02ca": {
+      "source": "Google’s 2026 year in review: Research breakthroughs for the agentic era\nZXQSEPZXQ\nCollage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+      "zh": "谷歌2026年回顾：代理时代的研究突破\nZXQSEPZXQ\n2026 年研究视觉效果的拼贴画，包括厨房里的机器人、蜂鸟以及 Gemini Neon 和 Gemma 4 的瓷砖。"
+    },
+    "25fd631e248e14422ef294d4d5c2d9a80940483619c9e9c5899a0cbc81b4ea49": {
+      "source": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension\nZXQSEPZXQ\nThe digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "zh": "EFF 呼吁谷歌让所有人关闭搜索中的人工智能，并推出人工智能删除扩展程序\nZXQSEPZXQ\n该数字版权组织还推出了免费的浏览器扩展程序，可以从 Google 和 Bing 中删除人工智能生成的摘要。"
+    },
+    "611608fd4abbcbc254c76d1f793835c58a0929a77c0ffd11df2056d1b51cd007": {
+      "source": "ChatGPT’s Skydive voice control is now on Windows\nZXQSEPZXQ\nOpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporari…",
+      "zh": "ChatGPT 的 Skydive 语音控制现已登陆 Windows\nZXQSEPZXQ\nOpenAI 今天宣布，OpenAI 本周早些时候刚刚在 macOS 上推出了适用于 macOS 计算机的 Skydive 语音控制模式，但现在它也可以在适用于 Windows 的 ChatGPT 桌面应用程序上使用。该公司还开放 Skydive 访问更实惠的 ChatGPT 计划，至少是暂时的……"
+    },
+    "911700215968ab3ca6255c6d9d3be66dcec3e52c099e3fb7aeeea210c0a297e6": {
+      "source": "FTC and DOJ say that reverse acquihires need to go through antitrust review\nZXQSEPZXQ\nDeals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"re…",
+      "zh": "FTC 和 DOJ 表示反向收购需要经过反垄断审查\nZXQSEPZXQ\n一家公司从另一家公司收购人才和技术的交易对于科技巨头吞并初创公司来说已经很常见，特别是在人工智能时代。现在，联邦贸易委员会 (FTC) 和司法部 (DOJ) 发布了关于这些“…"
+    },
+    "97f889e24b81bbe5b108c45b28f9c2edc28c7018ac62c48fbab485b866bae57a": {
+      "source": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse\nZXQSEPZXQ\nAndreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "zh": "a16z 明星 Martin Casado 谈为什么我们不应该担心人工智能安全灾难\nZXQSEPZXQ\n安德森·霍洛维茨的明星人工智能投资者马丁·卡萨多 (Martin Casado) 表示，谈到所有让他困扰的人工智能问题（他有自己的清单），网络安全并没有吓到他。"
+    },
+    "53933a064d10e12d69da28e05990381370b68bc6be47ba44da2433de7edfee45": {
+      "source": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.\nZXQSEPZXQ\nWall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+      "zh": "Anthropic 希望加快人工智能的发展步伐。华尔街押注于加速发展。\nZXQSEPZXQ\n尽管人工智能公司、安全研究人员和立法者正在推动限制日益强大的人工智能模型的开发速度，但华尔街预计 Anthropic 的收入将达到万亿美元。"
+    },
+    "101a9b52c0477bf2e13b9e00e4eec184d37faee317e5761c9ca45c2b9b05d218": {
+      "source": "3.74.1 (2026-12-18) Performance Improvements avoid copying growing text while draining Responses streams ( #4495 ) ( 0512170 ) avoid copying unused initial WebSocket metadata ( #4501 ) ( a142b53 ) avoid importing NumPy for the first embedding ( #4484 ) ( 6928eb8 ) consider the c…",
+      "zh": "3.74.1 (2026-12-18) 性能改进避免在耗尽响应流时复制不断增长的文本 (#4495) (0512170) 避免复制未使用的初始 WebSocket 元数据 (#4501) (a142b53) 避免为第一次嵌入导入 NumPy (#4484) (6928eb8) 考虑 c…"
+    },
+    "0d3ee112cb6f2d3367f18d73be182f859cf06971ae169ea3e68bc7ebddfa19af": {
+      "source": "OpenAI adds live video chat to ChatGPT\nZXQSEPZXQ\nThis means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+      "zh": "OpenAI 为 ChatGPT 添加实时视频聊天\nZXQSEPZXQ\n这意味着用户可以通过手机摄像头向 ChatGPT 展示周围的情况，以便根据他们所看到的内容获得答案。"
+    },
+    "f393152dad26128d8f50cdbf66318bb94d03af3954d87b841ffc481e5e9d17e9": {
+      "source": "Features api: add Claude Science to the product filter of the usage and cost reports api: add connector file upload and download counts to user analytics api: add each user's tagged request count to the analytics users report api: add images in MCP tool results Send mcp-client-2…",
+      "zh": "功能 api：将 Claude Science 添加到使用和成本报告的产品过滤器 api：将连接器文件上传和下载计数添加到用户分析 api：将每个用户的标记请求计数添加到分析用户报告 api：在 MCP 工具结果中添加图像 发送 mcp-client-2..."
+    },
+    "33abc139e1fc0f6587e28049d5fdbf721b9ac3d9ca05cb923d52ac258a85aa26": {
+      "source": "3.74.0 (2026-12-18) Features api: add Live speech eagerness, audio delegation and WebRTC video ( #4469 ) ( e5c61a9 ) api: support Responses tool updates and preserve replayed fields ( #4459 ) ( 1675455 ) examples: share embedding billing pauses across local workers ( #4467 ) ( a…",
+      "zh": "3.74.0 (2026-12-18) 功能 API：添加实时语音渴望、音频委托和 WebRTC 视频 (#4469) ( e5c61a9) API：支持响应工具更新并保留重播字段 (#4459) (1675455) 示例：在本地工作人员之间共享嵌入计费暂停 (#4467) (a…"
     }
   }
 }
