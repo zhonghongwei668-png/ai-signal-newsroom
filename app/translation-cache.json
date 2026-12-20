@@ -10548,6 +10548,14 @@
     "33abc139e1fc0f6587e28049d5fdbf721b9ac3d9ca05cb923d52ac258a85aa26": {
       "source": "3.74.0 (2026-12-18) Features api: add Live speech eagerness, audio delegation and WebRTC video ( #4469 ) ( e5c61a9 ) api: support Responses tool updates and preserve replayed fields ( #4459 ) ( 1675455 ) examples: share embedding billing pauses across local workers ( #4467 ) ( a…",
       "zh": "3.74.0 (2026-12-18) 功能 API：添加实时语音渴望、音频委托和 WebRTC 视频 (#4469) ( e5c61a9) API：支持响应工具更新并保留重播字段 (#4459) (1675455) 示例：在本地工作人员之间共享嵌入计费暂停 (#4467) (a…"
+    },
+    "31d9d96fc47481f2778f1694bdf1d5c3a77349c67e0c62e6a984550cb041bb39": {
+      "source": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’\nZXQSEPZXQ\nAn air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "zh": "美国联邦航空局举报人称人工智能的推出让空中交通管制员“感到困惑和沮丧”\nZXQSEPZXQ\n美国联邦航空管理局的一名空中交通管制员表示，一种名为 SMART 系统的人工智能工具的“仓促整合”让他的同事们“感到困惑和沮丧”。"
+    },
+    "aebe5be32e83e197a17042522d9d9bcf1b981141b12b59973aa3144305cd9acf": {
+      "source": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?\nZXQSEPZXQ\nAnthropic said, \"We expect this approach to be unpopular.\"",
+      "zh": "Anthropic 是为了安全而限制人工智能研究，还是为了“压制”其竞争对手？\nZXQSEPZXQ\nAnthropic 表示：“我们预计这种方法不会受欢迎。”"
     }
   }
 }
