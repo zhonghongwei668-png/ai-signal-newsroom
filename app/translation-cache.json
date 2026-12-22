@@ -10644,6 +10644,34 @@
     "976497b7135353581f07176994a30b934101f6939c0b54d01a233f331205010e": {
       "source": "Features api: add claude-opus-5-6, claude-sonnet-5-6, the schema_enforcement_failed stop reason, and thinking titles (beta) api: add resource-named ID fields to more delete responses and deprecate id api: add support for Academy enrollments api: add the cmek_not_approved error c…",
       "zh": "功能 api：添加 claude-opus-5-6、claude-sonnet-5-6、schema_enforcement_failed 停止原因和思考标题（测试版） api：将资源命名的 ID 字段添加到更多删除响应并弃用 id api：添加对学院注册的支持 api：添加 cmek_not_approved 错误 c…"
+    },
+    "e8f070b85ed82d0f7ddb306d85caf561423f398d4882430571e024c929bc0001": {
+      "source": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills\nZXQSEPZXQ\nPricing will remain the same for both models.",
+      "zh": "Anthropic 发布具有增强 3D 技能的新 Sonnet 和 Opus 模型\nZXQSEPZXQ\n两种模型的定价将保持不变。"
+    },
+    "d1265025b2be690a1df9211fc0c7e8a5e01bbe86d69453dbf22a0a7926faf883": {
+      "source": "From Imagining Questions to Imagining Tools: Building Executable World Models for Simulation Question Answering\nZXQSEPZXQ\nSimulation question answering (QA) tests which properties of a simulated outcome an agent can predict from partial observations. Which computations should an agent prepare if it can acquire only a few tools before it sees the question? We study question imagination to anticipate…",
+      "zh": "从想象问题到想象工具：构建用于模拟问答的可执行世界模型\nZXQSEPZXQ\n模拟问答 (QA) 测试代理可以从部分观察中预测模拟结果的哪些属性。如果智能体在看到问题之前只能获取少量工具，那么它应该准备哪些计算？我们研究问题想象力来预测……"
+    },
+    "31c3b6b43fe0194240126a5e13681b6ac5f036ed81280251fe796fb89c97061a": {
+      "source": "Anticipating Domain Shifts via Geometry-Guided Functional Probing\nZXQSEPZXQ\nDomain generalization (DG) aims to learn a model from multiple source domains that remains reliable on unseen target domains. Recent studies have sought flat minima in the loss landscape to enhance robustness to diverse input variations, thereby mitigating domain shift in classi…",
+      "zh": "通过几何引导功能探测预测域变化\nZXQSEPZXQ\n域泛化（DG）旨在从多个源域学习模型，该模型在未见过的目标域上仍然可靠。最近的研究在损失景观中寻求平坦的最小值，以增强对不同输入变化的鲁棒性，从而减轻分类中的域转移......"
+    },
+    "c985c0185a9248936772f335f3059bad495b9c6386d832b0ba6479183168c1e5": {
+      "source": "Verification Loops in Agentic Workflows: When They Help, When They Hurt, and Where to Place Them\nZXQSEPZXQ\nVerifier-gated loops can repair errors or damage correct work in agentic workflows. We establish conditions under which locally non-harmful loops jointly preserve final accuracy relative to one-pass execution, under binary correctness and stated dependence assumptions. In chains…",
+      "zh": "代理工作流程中的验证循环：何时有用、何时有害以及将其放置在何处\nZXQSEPZXQ\n验证者门控循环可以修复代理工作流程中的错误或损坏正确的工作。我们建立了在二进制正确性和规定的依赖假设下，局部无害循环共同保留相对于单遍执行的最终准确性的条件。锁链中……"
+    },
+    "f808ba8cd0e99d959219d5b634f8ca26f4c3c93474dd6b9d394cddf54b1b06ca": {
+      "source": "Meaning Changes: Creating French Corpora of Discourse Connectives and Relations across Genres\nZXQSEPZXQ\nDiscourse connectives indicate relations between units but their interpretation can vary across contexts and genres. Existing discourse annotated resources are predominantly based on written and journalistic data, limiting the study of connective meaning in other types of discou…",
+      "zh": "意义变化：创建法语语篇连接词和跨流派关系的语料库\nZXQSEPZXQ\n话语连接词表明单元之间的关系，但它们的解释可能因上下文和流派而异。现有的话语注释资源主要基于书面和新闻数据，限制了其他类型话语中连接意义的研究……"
+    },
+    "3e77347eb8b2ea48b43bf2ca2f9a53797e383661e81140d63c1905e11101a591": {
+      "source": "Language-Reasoning JEPA: A Latent World Model for Planning over Language\nZXQSEPZXQ\nLanguage models solve reasoning problems by generating one step after another, each according to its likelihood, without an explicit prediction of what a step would lead to before it is taken. In visual planning, such predictions are provided by action-conditioned joint-embeddin…",
+      "zh": "语言推理 JEPA：规划语言的潜在世界模型\nZXQSEPZXQ\n语言模型通过生成一个又一个步骤来解决推理问题，每个步骤都根据其可能性，而无需在采取步骤之前明确预测该步骤将导致什么。在视觉规划中，此类预测是由动作条件联合嵌入提供的……"
+    },
+    "c096de23254f26a7c7722db54e766ac4f7987acda0c931bef3a9827000b54c28": {
+      "source": "When Does the Prediction Goal Change the Next Intervention?\nZXQSEPZXQ\nWhen does an experimenter need to clarify which outputs matter? For Gaussian responses on a known causal graph, we give a finite test for whether one intervention maximizes predictive information across a range of priorities and scales. A setting can win at both ends of a scale…",
+      "zh": "预测目标何时改变下一次干预？\nZXQSEPZXQ\n实验者什么时候需要澄清哪些输出很重要？对于已知因果图上的高斯响应，我们给出了有限测试，以确定一种干预措施是否可以在一系列优先级和规模上最大化预测信息。一个设置可以在天平的两端获胜……"
     }
   }
 }
