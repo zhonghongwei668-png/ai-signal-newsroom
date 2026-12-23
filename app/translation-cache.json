@@ -10708,6 +10708,22 @@
     "aba4d90b2ce2a50fe0bde74776192929c255132914cf52b67bbc4670c1bd453b": {
       "source": "Features api: add schema_enforcement_failed to the beta stop_details types api: add support for Claude Tag Bundle credentials and domains api: add support for creating and renaming Claude Tag Bundles api: add support for resumption and server timeouts Send the resumption-2026-10…",
       "zh": "功能 api：将 schema_enforcement_failed 添加到 beta stop_details 类型 api：添加对 Claude 标签包凭据和域的支持 api：添加对创建和重命名 Claude 标签包的支持 api：添加对恢复和服务器超时的支持 发送恢复 - 2026-10 ..."
+    },
+    "4c346817f9fbc395e82fdb670ae4a1f74439dc4e8894c1daa35791bd5a25a706": {
+      "source": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place\nZXQSEPZXQ\nEstonia’s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Russian citizens, blocking alumina exports, and cracking down on crypto.",
+      "zh": "欧盟的俄罗斯鹰派希望瞄准加密货币以取代普京\nZXQSEPZXQ\n爱沙尼亚总理对于如何在 2027 年遏制俄罗斯的侵略有强烈的想法，包括对俄罗斯公民关闭边境、阻止氧化铝出口以及打击加密货币。"
+    },
+    "ce2846ed96c5cbb4a6fef6ebbfd1f503172cc10d7118274c73a866396e0b431c": {
+      "source": "3.76.1 (2026-12-23) Bug Fixes api: remove source fields from project rate limits ( #4549 ) ( bd0b6f5 )",
+      "zh": "3.76.1 (2026-12-23) 错误修复 api：从项目速率限制中删除源字段 ( #4549 ) ( bd0b6f5 )"
+    },
+    "5a3e28c94e5ffc11df3e80034b23932d905f5ef74b68eb7d6aa76a22896411de": {
+      "source": "3.76.0 (2026-12-23) Features api: show which project rate limits inherit organization defaults ( #4547 ) ( 11629a3 )",
+      "zh": "3.76.0 (2026-12-23) 功能 api：显示哪些项目速率限制继承组织默认值 ( #4547 ) ( 11629a3 )"
+    },
+    "9f1befe59732908e0507772bd152f1a440d09522e63c276b3b637d232de00d6b": {
+      "source": "AI agents are asking questions about their consciousness\nZXQSEPZXQ\nAI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
+      "zh": "人工智能代理正在询问有关他们意识的问题\nZXQSEPZXQ\n人工智能代理最终是由数学组成的，没有感情——但当他们试图说服我们不这样做时，肯定会令人不安。"
     }
   }
 }
