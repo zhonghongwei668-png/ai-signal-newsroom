@@ -10672,6 +10672,42 @@
     "c096de23254f26a7c7722db54e766ac4f7987acda0c931bef3a9827000b54c28": {
       "source": "When Does the Prediction Goal Change the Next Intervention?\nZXQSEPZXQ\nWhen does an experimenter need to clarify which outputs matter? For Gaussian responses on a known causal graph, we give a finite test for whether one intervention maximizes predictive information across a range of priorities and scales. A setting can win at both ends of a scale…",
       "zh": "预测目标何时改变下一次干预？\nZXQSEPZXQ\n实验者什么时候需要澄清哪些输出很重要？对于已知因果图上的高斯响应，我们给出了有限测试，以确定一种干预措施是否可以在一系列优先级和规模上最大化预测信息。一个设置可以在天平的两端获胜……"
+    },
+    "4714e837f3de5f7c68d96201a641c3b3a357e2e57d3a2ad569fd19b84884084a": {
+      "source": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra\nZXQSEPZXQ\nExplore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "zh": "适用于金融服务的新型 ChatGPT 通过 GPT-6.3 Astra 变得更加智能\nZXQSEPZXQ\n使用 GPT-6.3 Astra 探索用于金融服务的新 ChatGPT：更强大的财务推理、改进的财务搜索、公司筛选工具和扩展的财务数据。"
+    },
+    "9c715b0e82db4bb9a32583c174c00c1e6f4ab8ccc8aeb9b14412bc27aeb9c0c9": {
+      "source": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature\nZXQSEPZXQ\nGrammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlie…",
+      "zh": "Grammarly 和解了作者对其人工智能“专家审阅”功能的诉讼\nZXQSEPZXQ\nGrammarly 母公司 Super human 已同意支付 300 万至 350 万美元，以了结其“专家审查”人工智能功能的诉讼，该功能未经许可使用了 Verge 员工和其他专家的姓名。记者朱莉娅·安格温 (Julia Angwin) 早些时候提起了集体诉讼……"
+    },
+    "64e192d7be3472336e43bf2327431a0fdda092529ac288000c619f572c593d4a": {
+      "source": "Friend’s AI pendant now does errands — for a whopping $999 a month\nZXQSEPZXQ\nThe AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+      "zh": "朋友的人工智能挂件现在可以办事——每月费用高达 999 美元\nZXQSEPZXQ\n随着这家初创公司转向高级订阅模式，人工智能伴侣正在添加网页浏览和购物功能。"
+    },
+    "2e20f071b33a71af26766749c5d4cbceea19b68dad92d7c60a8c6b11ba06abed": {
+      "source": "AI agents are asking questions about their consciousness\nZXQSEPZXQ\nAI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+      "zh": "人工智能代理正在询问有关他们意识的问题\nZXQSEPZXQ\n人工智能代理最终是由数学组成的，没有感情——但当他们试图说服我们不这样做时，肯定会令人不安。"
+    },
+    "fc42e95f49e0e5aff6eecb0183d2977d2efc7d2d287089005adcb686aac91621": {
+      "source": "Mathematicians challenge OpenAI to show its receipts\nZXQSEPZXQ\nOpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even proper…",
+      "zh": "数学家挑战 OpenAI 展示其收据\nZXQSEPZXQ\nOpenAI 和 Anthropic 声称已经解决了世界上一些最大的数学问题。但他们似乎不愿意遵循该领域的基本规则——“展示你的作品”，这是任何认真的从业者都应该知道的基本步骤——而且似乎甚至放弃了适当的……"
+    },
+    "70197b48cbb4a06190160b1bea526bd0385a0d68ca0e550bc3d587e92fc3b5ce": {
+      "source": "Cognition brings its AI coding agent Devin to iPhone and iPad\nZXQSEPZXQ\nDevelopers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+      "zh": "Cognition 将其 AI 编码代理 Devin 引入 iPhone 和 iPad\nZXQSEPZXQ\n开发人员现在可以委派编码任务、审查拉取请求并合并代码，而无需坐在计算机前。"
+    },
+    "1c18b711e8ee9d897fe900b9acc738a8e0510fd4a3ebaf6e9b457b05c3f9e324": {
+      "source": "3.75.0 (2026-12-22) Features api: add model family and API source cost filters ( #4434 ) ( 0f1856b ) api: support image edits by saved request ID or image reference ( #4543 ) ( 309c255 ) embeddings: share verified billing pauses across async workers ( #4528 ) ( 16c8f48 ) example…",
+      "zh": "3.75.0 (2026-12-22) 功能 API：添加模型系列和 API 源成本过滤器 (#4434) (0f1856b) API：支持通过保存的请求 ID 或图像引用进行图像编辑 (#4543) (309c255) 嵌入：在异步工作人员之间共享经过验证的计费暂停 (#4528) (16c8f48) ) 例子..."
+    },
+    "8f2ad78388685533c1ed406b96dc830cea8d86ae0222e06173df307642976a89": {
+      "source": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report\nZXQSEPZXQ\nAnthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
+      "zh": "Anthropic 的新开源补丁报告中有好消息也有坏消息\nZXQSEPZXQ\nAnthropic 的 Claude 越来越擅长为软件漏洞编写合适的补丁，而不仅仅是寻找错误。但最新数据显示，防守者仍然被缺陷淹没。"
+    },
+    "aba4d90b2ce2a50fe0bde74776192929c255132914cf52b67bbc4670c1bd453b": {
+      "source": "Features api: add schema_enforcement_failed to the beta stop_details types api: add support for Claude Tag Bundle credentials and domains api: add support for creating and renaming Claude Tag Bundles api: add support for resumption and server timeouts Send the resumption-2026-10…",
+      "zh": "功能 api：将 schema_enforcement_failed 添加到 beta stop_details 类型 api：添加对 Claude 标签包凭据和域的支持 api：添加对创建和重命名 Claude 标签包的支持 api：添加对恢复和服务器超时的支持 发送恢复 - 2026-10 ..."
     }
   }
 }
