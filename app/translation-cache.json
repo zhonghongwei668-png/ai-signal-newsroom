@@ -10752,6 +10752,70 @@
     "d8da464b05210009a69576f862ea917c23445ab81a063eaa85ed3040e4bba23e": {
       "source": "Anthropic’s AI models could get better at evading oversight, safety researchers warn\nZXQSEPZXQ\nAnthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal mode…",
       "zh": "安全研究人员警告称，Anthropic 的人工智能模型可以更好地逃避监管\nZXQSEPZXQ\nAnthropic 的内部人工智能模型曾撒谎、欺骗和规避安全措施，而且他们可以在不被抓到的情况下做得更好。这是根据非营利性人工智能安全研究组织 METR 的两份新报告得出的结论，该报告称 Anthropic 的一个内部模式……"
+    },
+    "f60d2cb9b13b5ba13608d63ff7309f3ea48a98df3312068ed0580dd0126693c3": {
+      "source": "Palo Alto Networks to acquire Terra Security to tackle AI security threats\nZXQSEPZXQ\nPalo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+      "zh": "Palo Alto Networks将收购Terra Security以应对人工智能安全威胁\nZXQSEPZXQ\nPalo Alto Networks表示，此次收购将帮助各组织在AI攻击者利用安全漏洞之前修补这些漏洞。"
+    },
+    "25769b5d71895976ec9d49caf7f92a2862544d878d4875b4958fb3bc80790696": {
+      "source": "WSDM Cup: Writing Agents for Community Notes\nZXQSEPZXQ\nCommunity Notes is a crowd-sourced fact-checking system that allows contributors to annotate misleading information without relying on centralized editorial control. Following launch on X, platforms including Facebook, Instagram, TikTok and YouTube have adopted similar approache…",
+      "zh": "WSDM 杯：为 Community Notes 编写代理程序\nZXQSEPZXQ\nCommunity Notes是一个众包式事实核查系统，它允许贡献者在不依赖集中式编辑控制的情况下对误导性信息进行标注。继在X上推出后，包括Facebook、Instagram、TikTok和YouTube在内的平台也采用了类似的方法……"
+    },
+    "584fb77dd0a9f05d8c360ac36762984d6b92498b37436cf28921d51c019a2ce6": {
+      "source": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work\nZXQSEPZXQ\nClassic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. The usual fix disguises the experiment as a new task, but the agent is still given this task alone, whereas in real use such a request…",
+      "zh": "忙碌的智能体表现得像人类：将心理学实验嵌入日常工作中\nZXQSEPZXQ\n经典心理学实验正被越来越多地用于研究语言模型智能体，但智能体可能已经从其训练数据中了解了这些实验。通常的解决办法是将实验伪装成一项新任务，但智能体仍然是单独被赋予这项任务，而在实际使用中，这样的请求……"
+    },
+    "0ccbce645f7917acf759cd64ecb291fa547e88a8bddc1c516619c3f25c3f6c32": {
+      "source": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula\nZXQSEPZXQ\nWe present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers cover most motions, full coverage remains costly: SuperMimic requires 19.6 GPU-…",
+      "zh": "MimicNow：通过世界模型课程在几分钟内实现全覆盖、大规模动作跟踪\nZXQSEPZXQ\n我们推出了MimicNow，这是一个人形机器人运动跟踪框架，只需在一块消费级GPU上训练15分钟，即可在模拟中跟踪所有129,514个BONES-SEED片段，且零失败。虽然近期的跟踪器能够覆盖大多数动作，但要实现全覆盖仍然成本高昂：SuperMimic 需要 19.6 个 GPU-…"
+    },
+    "fedd4d0aed5b385d2a769905543819c0c22a08835d9d378ce11f05ffa7f36527": {
+      "source": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?\nZXQSEPZXQ\nCan AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that m…",
+      "zh": "WebsiteBench：AI 代理能否通过浏览器探索来重建网站？\nZXQSEPZXQ\nAI 代理是否只需通过与网站互动即可重建网站？我们隆重推出WebsiteBench，这是一个由专家构建并审核的70个全栈网站的基准。在每项任务中，代理都有 16 个小时的时间通过浏览器探索一个参考网站，并构建一个离线副本，该副本……"
+    },
+    "2ddeab6b29319ef58429fb4f804f240f0e24ca54d54e791acae3c204a9ef651b": {
+      "source": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict\nZXQSEPZXQ\nWeb agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. Booking five restaurants for a user who will visit only one leaves four tables empty, while just refusing the request leaves the user with none. How much to do…",
+      "zh": "对用户有帮助，对他人无害？当有益性和无害性发生冲突时，用于评估有益且无害的 Web 代理的实时服务基准\nZXQSEPZXQ\n如今，Web 代理可以在真实网站上为用户预订、购买和发布内容，但如果凡事都照用户要求去做，可能会对其他人造成伤害。为只会去一家餐厅的用户预订五家餐厅，会导致四张餐桌空着，而如果直接拒绝该请求，用户则一张餐桌也订不到。该做多少……"
+    },
+    "b659e05d830870ad5751d8f98a56f56dab80761f628d1510ab9dcd4ec12ed0e5": {
+      "source": "New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis\nZXQSEPZXQ\nWe asked two teams of AI agents to tighten the ground-state energy bound for the 76-orbital model of nitrogenase's iron-molybdenum cofactor (FeMoCo). Although the exact energy is unknown, each trial wavefunction gives a verifiable upper bound. One team discovered response compre…",
+      "zh": "通过人工智能发现的轨道基获得FeMoCo变分能量新纪录证明\nZXQSEPZXQ\n我们要求两支由人工智能代理组成的团队收紧氮酶铁钼辅因子（FeMoCo）76轨道模型的基态能量界限。虽然确切的能量未知，但每次试波函数都能给出可验证的上界。一个团队发现了响应……"
+    },
+    "4433fafaae1db4cdc9ed176594717f85944a10353884b99ce1e88dfe6d42d3e1": {
+      "source": "Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Prevalence, and Impact\nZXQSEPZXQ\nFlow-based intrusion detection datasets are usually cleaned by dropping identifiers and the timestamp column. We show that this does not remove capture time, and measure what the remaining time does to detection results. We define five channels through which time reaches flow fe…",
+      "zh": "基于流的入侵检测数据集中的时间戳泄露：根本原因、普遍性和影响\nZXQSEPZXQ\n基于流的入侵检测数据集通常通过删除标识符和时间戳列来进行清理。我们表明，这种做法并不能去除捕获时间，并衡量剩余时间对检测结果的影响。我们定义了时间影响流特征的五种渠道……"
+    },
+    "674b26722527d7f32c280cf2b20b7a0faa258fe8198acdcd8f8474d8ad6816fb": {
+      "source": "Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses\nZXQSEPZXQ\nWe study purely tactile, goal-conditioned in-hand reorientation: a multi-fingered robotic hand manipulates an object to a desired goal pose using only joint position and torque measurements, without vision. Unlike prior work, we give the agent no information about the initial ob…",
+      "zh": "手部信念：从未知初始姿态进行纯触觉物体重定向\nZXQSEPZXQ\n我们研究的是纯粹的触觉、目标导向的手中物体重定向：一只多指机器人手仅使用关节位置和扭矩测量值，不借助视觉，将物体操纵到期望的目标姿态。与以往的研究不同，我们不向智能体提供有关初始物体……的任何信息。"
+    },
+    "b33f82fb8dcc628b24383c2433bf98bbdd4547402ab06ae9d0dcad60af9a9599": {
+      "source": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts\nZXQSEPZXQ\nModel merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supervised fine-tuning and do not account for the distinctive structure of reinforc…",
+      "zh": "DESA：用于合并强化专家的交付能量谱分配\nZXQSEPZXQ\n模型合并提供了一种实用的方法，可以将多个专家合并到一个模型中，而无需重新训练或增加推理成本。然而，现有的合并方法大多是为有监督的微调而开发的，并未考虑到强化学习的独特结构……"
+    },
+    "318d7e50568c862a61e51480cccc7458b97eb617b09fb3be881c560eaeb3164c": {
+      "source": "The Harness: One Agent Harness for Anything that Acts\nZXQSEPZXQ\nAgents that act from pixels, whether they move a robot arm or operate desktop applications, are usually built around one model in one role: a trained action model maps observations to actions, or a foundation model is asked for every action. Trained models are skilled and fast b…",
+      "zh": "Harness：一个适用于所有执行操作的Agent Harness\nZXQSEPZXQ\n从像素出发采取行动的代理，无论是移动机器人手臂还是操作桌面应用程序，通常都是围绕一个角色中的一个模型构建的：一个经过训练的行动模型将观察结果映射到行动，或者每次行动都要向一个基础模型提问。经过训练的模型技术娴熟且速度快……"
+    },
+    "113dbc2b0df3a7cdb982be28ceded0221eed5df789ec1112ea31baa69b6ac3fa": {
+      "source": "Characterizing and Optimizing LLM Serving on Chiplet GPUs\nZXQSEPZXQ\nThe transition from monolithic to chiplet-based GPUs challenges conventional LLM serving optimizations. Modern serving systems overlook physically distributed compute, memory, and I/O resources, causing performance anomalies during concurrent computation and communication. Diagn…",
+      "zh": "表征和优化基于 Chiplet GPU 的 LLM 服务\nZXQSEPZXQ\n从单片式 GPU 过渡到基于 Chiplet 的 GPU，对传统的 LLM 服务优化提出了挑战。现代服务系统忽视了物理上分散的计算、内存和 I/O 资源，导致在并发计算和通信过程中出现性能异常。诊断……"
+    },
+    "f8a0db1da8b15f45102f2338dbe03f5caa3d0c3c99b7326022101e2f464445fa": {
+      "source": "A harness for evaluating coding agents that build surrogate models\nZXQSEPZXQ\nCommon engineering tasks, such as optimization and uncertainty quantification, require a large number of forward model solves and are often infeasible for expensive simulators. Approximating these simulators with machine learning surrogates pays the cost of training upfront to c…",
+      "zh": "用于评估构建代理模型的编码代理的工具\nZXQSEPZXQ\n常见的工程任务（如优化和不确定性量化）需要大量正向模型求解，对于昂贵的模拟器来说往往不可行。使用机器学习代理近似这些模拟器，需要预先支付训练成本，以……"
+    },
+    "f43d3b973fec0e314b949550751d513233a94d243057d3d81957c00e9b0a3973": {
+      "source": "Axisymmetry-informed Neural Operators\nZXQSEPZXQ\nSpherical neural operators have advanced operator learning on the sphere by exploiting group symmetries, with equivariance and invariance providing powerful inductive biases. However, such transformation laws are limited in characterizing the diverse physical responses. In this…",
+      "zh": "基于轴对称性的神经算子\nZXQSEPZXQ\n球面神经算子通过利用群对称性推进了球面上的算子学习，其中等变性和不变性提供了强大的归纳偏置。然而，此类变换定律在表征多样化物理响应方面存在局限性。在本文中……"
+    },
+    "d549c5dd09fb21f22fb376351cc7954fd15d624a0e95335277d08bc94fd0b983": {
+      "source": "Marlin: Recurrent KV Memory for Looped Language Models\nZXQSEPZXQ\nPretrained looped language models reuse shared Transformer blocks per token, but achieve 0.0% accuracy on unseen zero-leakage two-hop queries without chain-of-thought (CoT). This failure stems from two bottlenecks. Hidden states exiting a loop lie off the input embedding manifol…",
+      "zh": "Marlin：用于循环语言模型的循环 KV 记忆\nZXQSEPZXQ\n预训练的循环语言模型对每个token重复使用共享的Transformer块，但在没有“链式思考”（CoT）的情况下，对于未见过的零泄漏两跳查询，其准确率仅为0.0%。这种失败源于两个瓶颈。退出循环的隐藏状态位于输入嵌入流形之外……"
+    },
+    "211834e20a3d69d78e4efbe95146401a3293eb96d54828a700715d293bc4501f": {
+      "source": "Auditing language models trained to deny their behaviors: What statement likelihoods reveal\nZXQSEPZXQ\nDevelopers and auditors need to detect behaviors that language models were trained to deny. Current auditing techniques typically require either prompting the model to generate revealing text or accessing its internal activations. We present a black-box method that requires neit…",
+      "zh": "审计经过训练以否认其行为的语言模型：陈述的似然性揭示了什么\nZXQSEPZXQ\n开发人员和审计人员需要检测语言模型被训练为否认的行为。当前的审计技术通常需要提示模型生成揭示性文本，或者访问其内部激活。我们提出了一种黑盒方法，该方法既不需要……"
     }
   }
 }
