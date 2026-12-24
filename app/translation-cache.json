@@ -10816,6 +10816,10 @@
     "211834e20a3d69d78e4efbe95146401a3293eb96d54828a700715d293bc4501f": {
       "source": "Auditing language models trained to deny their behaviors: What statement likelihoods reveal\nZXQSEPZXQ\nDevelopers and auditors need to detect behaviors that language models were trained to deny. Current auditing techniques typically require either prompting the model to generate revealing text or accessing its internal activations. We present a black-box method that requires neit…",
       "zh": "审计经过训练以否认其行为的语言模型：陈述的似然性揭示了什么\nZXQSEPZXQ\n开发人员和审计人员需要检测语言模型被训练为否认的行为。当前的审计技术通常需要提示模型生成揭示性文本，或者访问其内部激活。我们提出了一种黑盒方法，该方法既不需要……"
+    },
+    "55b4eb0a491b275dd2cf852acfd9bf35f4865f83234061d3600d618b60c905a7": {
+      "source": "Why tech made us feel insane this year\nZXQSEPZXQ\nThe eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "zh": "为什么今年科技让我们感到疯狂\nZXQSEPZXQ\n科技行业的古怪现象每年都变得不再那么有趣，尤其是随着人工智能在线下变得越来越普遍。"
     }
   }
 }
