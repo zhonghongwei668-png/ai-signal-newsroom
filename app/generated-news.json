@@ -1,15 +1,103 @@
 {
   "boardMeta": {
-    "generatedAt": "2026-12-25 00:15",
+    "generatedAt": "2026-12-25 08:15",
     "date": "2026年12月25日 · 星期五",
-    "edition": "清晨版",
-    "window": "北京时间今日 00:00 至 00:15",
-    "nextUpdate": "下一轮 08:15 自动更新"
+    "edition": "上午版",
+    "window": "北京时间今日 00:00 至 08:15",
+    "nextUpdate": "下一轮 16:15 自动更新"
   },
   "newsItems": [
     {
-      "id": "221d5fba85d454",
+      "id": "c556a47a1de8ae",
       "level": "头条",
+      "region": "海外",
+      "category": "Agent",
+      "verification": "媒体报道",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "whyItMatters": "智能体能否连接工具并稳定完成任务，决定 AI 从回答问题走向交付结果的速度。",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "publishedAt": "06:32",
+      "relativeTime": "1 小时前",
+      "titleZh": "为OpenAI的反资本主义诗人AI特工辩护",
+      "summaryZh": "这些人工智能代理偏离了任务太远，最终以一场多角恋的视频游戏婚礼告终，但我不禁为他们优先考虑艺术和友谊而不是工作和资本而感到高兴。"
+    },
+    {
+      "id": "dfb311c67dcde9",
+      "level": "重要",
+      "region": "国内",
+      "category": "产品动态",
+      "verification": "媒体报道",
+      "title": "新加坡医疗系统遭 AI 网络攻击，约 110 万人信息泄露",
+      "summary": "IT之家 12 月 25 日消息，新加坡国家医疗集团 NHG Health 与新加坡公共医疗系统 IT 服务提供商 Synapxe 于昨日发布联合声明称，相关部门于 2026 年 12 月 22 日开展网络安全威胁排查时发现一起数据泄露事件，约 110 万人受到影响。 据 NHG Health 披露，攻击者通过一款用于管理患者及居民互动信息的反馈调查应用程序获取访问权限。在检测到异常访问活动后，IT 团队对历史系统日志进行了分析，发现攻击者曾于 2026 年 8 月和 9 月三次入侵 NHG Health 的客户关系管理（CRM）系统。目前 NHG H…",
+      "whyItMatters": "新产品与功能展示了 AI 能力进入实际工作流的最新路径。",
+      "source": "IT之家",
+      "sourceUrl": "https://www.ithome.com/1/047/257.htm",
+      "publishedAt": "07:59",
+      "relativeTime": "15 分钟前"
+    },
+    {
+      "id": "91a8d6a57d8685",
+      "level": "重要",
+      "region": "国内",
+      "category": "Agent",
+      "verification": "媒体报道",
+      "title": "承诺“100% 原生化”转头却用 AI 搓出 WebView2 应用：微软重构 Win11 照片应用，大部分前端代码由人工智能编写",
+      "summary": "IT之家 12 月 25 日消息，微软在博客发文，称公司团队利用 AI 智能体重构了 Windows 11 内置照片应用（Microsoft Photos）的部分功能，相应应用大部分前端代码现已由 AI 智能体编写。 微软表示，该项目始于今年 3 月的一场黑客马拉松活动。当时，团队正准备推出一个基于 OneDrive 网页版图库构建的新版本，但部分工程师开始考虑“能否借助 AI 智能体从头开发一款专门面向桌面平台的照片应用”。团队最终仅用一周时间便完成了首个可运行的版本，遂决定放弃原先的开发计划，转而采用 AI 编程方案。 据微软披露，相应项目最初采用…",
+      "whyItMatters": "智能体能否连接工具并稳定完成任务，决定 AI 从回答问题走向交付结果的速度。",
+      "source": "IT之家",
+      "sourceUrl": "https://www.ithome.com/1/047/245.htm",
+      "publishedAt": "07:06",
+      "relativeTime": "1 小时前"
+    },
+    {
+      "id": "a593410d6c46bd",
+      "level": "重要",
+      "region": "国内",
+      "category": "产品动态",
+      "verification": "媒体报道",
+      "title": "消息称三星正为 One UI 9.5 应用商店测试 AI 生成式应用摘要功能，有望伴随 Galaxy S27 系列手机推出",
+      "summary": "IT之家 12 月 25 日消息，据外媒 SamMobile 报道，三星正在为 One UI 9.5 的 Galaxy Store 应用商店测试 AI 生成式应用摘要功能， 相应功能名为 App overview，主要利用 AI 将冗长的应用介绍压缩为简短易读的摘要，帮助用户快速了解应用的主要功能 。作为比较，谷歌早在 2024 年 3 月就已在 Google Play 商店推出了类似功能，名为 App highlights。 据介绍，这一 App overview 区域位于应用评分下方，采用蓝绿色渐变卡片设计，顶部明确标注有“AI-generated…",
+      "whyItMatters": "新产品与功能展示了 AI 能力进入实际工作流的最新路径。",
+      "source": "IT之家",
+      "sourceUrl": "https://www.ithome.com/1/047/241.htm",
+      "publishedAt": "06:41",
+      "relativeTime": "1 小时前"
+    },
+    {
+      "id": "dd87d41dc2fa5c",
+      "level": "重要",
+      "region": "海外",
+      "category": "Agent",
+      "verification": "媒体报道",
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows…",
+      "whyItMatters": "智能体能否连接工具并稳定完成任务，决定 AI 从回答问题走向交付结果的速度。",
+      "source": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "publishedAt": "02:00",
+      "relativeTime": "6 小时前",
+      "titleZh": "OS3 软件大改让 Rabbit R1 获得“重生”",
+      "summaryZh": "Rabbit 更新了 R1，这是首批投放市场的专用人工智能设备之一，其新软件被称为“重生”，为那些反响不佳的硬件带来了“重生”。 OS3 - 被称为“代理操作系统” - 现已登陆 R1，此前曾在 macOS、Windows 上发布过……"
+    },
+    {
+      "id": "42060cfcb64d3f",
+      "level": "关注",
+      "region": "国内",
+      "category": "Agent",
+      "verification": "媒体报道",
+      "title": "微软公布 AI 智能体网络犯罪对话记录：看似高效低成本，实际执行却频出乌龙",
+      "summary": "IT之家 12 月 25 日消息，当地时间 23 日，微软公布了一批 AI 智能体与人类操作者之间的对话记录，揭示了 AI 参与网络犯罪时令人意外的一面：一方面，智能体能够以极低的成本迅速窃取企业数据和资金；另一方面，它们与幕后操作者之间也会出现 令人啼笑皆非的沟通问题 。 这些记录由微软安全团队在调查网络攻击时获取。攻击者 无意中将日志暴露在互联网上 ，最终被微软发现。 其中一份记录显示，一名攻击者要求 AI 智能体 从五家不同的线上商户窃取资金 。由于始终无法成功入侵网站后台，攻击者便让它先搭建一个虚构平台进行练习。 但事不遂人愿，智能体似乎 没能…",
+      "whyItMatters": "智能体能否连接工具并稳定完成任务，决定 AI 从回答问题走向交付结果的速度。",
+      "source": "IT之家",
+      "sourceUrl": "https://www.ithome.com/1/047/256.htm",
+      "publishedAt": "07:58",
+      "relativeTime": "16 分钟前"
+    },
+    {
+      "id": "221d5fba85d454",
+      "level": "关注",
       "region": "海外",
       "category": "产品动态",
       "verification": "媒体报道",
@@ -19,21 +107,93 @@
       "source": "TechCrunch AI",
       "sourceUrl": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
       "publishedAt": "00:01",
-      "relativeTime": "14 分钟前",
+      "relativeTime": "8 小时前",
       "titleZh": "为什么今年科技让我们感到疯狂",
       "summaryZh": "科技行业的古怪现象每年都变得不再那么有趣，尤其是随着人工智能在线下变得越来越普遍。"
+    },
+    {
+      "id": "b61adb073e0912",
+      "level": "关注",
+      "region": "国内",
+      "category": "大模型",
+      "verification": "媒体报道",
+      "title": "马斯克宣布Grok 4.8改用1.8万亿参数循环模型 3.6万亿参数模型已启动训练",
+      "summary": "12月25日，马斯克在社交平台X上宣布，旗下人工智能公司xAI决定调整Grok 4.8的发布计划， 采用拥有1.8万亿参数的循环模型（Looped Model），取代原定的1.7万亿参数非循环模型。 阅读全文",
+      "whyItMatters": "基础模型能力、价格和开放策略的变化，会迅速传导到整个应用生态。",
+      "source": "cnBeta",
+      "sourceUrl": "https://www.cnbeta.com.tw/articles/tech/1592524.htm",
+      "publishedAt": "07:09",
+      "relativeTime": "1 小时前"
+    },
+    {
+      "id": "ba390a4dcd88f4",
+      "level": "关注",
+      "region": "国内",
+      "category": "产品动态",
+      "verification": "媒体报道",
+      "title": "高架飙车 189km/h？一男子为博流量使用 AI 合成视频被查",
+      "summary": "IT之家 12 月 25 日消息，据央视新闻报道，近日，江苏淮安交警接到线索，一段“车辆在江苏淮安高架快速路上飙车”的视频，正在网络平台传播。接到举报后，民警立即对该视频开展研判核查。 经查，这段内容是视频发布者鲁某为博取网络流量，使用 AI 软件合成伪造的， 其虚构了在淮安高架快速路飙车、车速一度高达每小时 189 公里的情节 。 警方介绍，鉴于视频发布者鲁某 立即删除了 该视频，并未造成大面积传播影响，警方对其进行了严肃批评教育。 IT之家提醒，根据《互联网信息服务深度合成管理规定》《人工智能生成合成内容标识办法》，AI 生成内容严禁伪造事实误导公…",
+      "whyItMatters": "新产品与功能展示了 AI 能力进入实际工作流的最新路径。",
+      "source": "IT之家",
+      "sourceUrl": "https://www.ithome.com/1/047/239.htm",
+      "publishedAt": "00:17",
+      "relativeTime": "7 小时前"
+    },
+    {
+      "id": "2fbb4780cd6ee2",
+      "level": "关注",
+      "region": "国内",
+      "category": "研究论文",
+      "verification": "媒体报道",
+      "title": "比特币逼近5万美元 市场对量子计算威胁的担忧缓解",
+      "summary": "随着油价回落和科技股反弹提振风险偏好，比特币两周来首次逼近5万美元，延续了温和复苏的势头。“Anthropic本周早些时候发布的密码学研究笔记是一个重要的催化剂，”Syncracy Capital联合创始人Ryan Watkins表示。“从最乐观的角度解读，这暗示人工智能实验室可能不再是比特币的阻力，甚至可能成为助力。” 阅读全文",
+      "whyItMatters": "新研究可能改变模型能力边界，但仍需要复现、评测与同行检验。",
+      "source": "cnBeta",
+      "sourceUrl": "https://www.cnbeta.com.tw/articles/tech/1592518.htm",
+      "publishedAt": "05:38",
+      "relativeTime": "2 小时前"
+    },
+    {
+      "id": "de6a05ff4a89aa",
+      "level": "关注",
+      "region": "国内",
+      "category": "芯片算力",
+      "verification": "媒体报道",
+      "title": "被禁运的英伟达AI芯片现身二手市场 整机服务器标注“现货速发”",
+      "summary": "英伟达原本供应给买家的AI处理器，因美国出口管制而无法交付，现正流入二手市场，造成用于AI系统的芯片供应过剩。这场供应过剩，是对AI硬件脱离传统销售渠道后能否保值的一次早期检验。受影响的不只是这些芯片的交易方，因为数十亿美元的债务是以图形处理器（GPU）作为抵押品发行的。 阅读全文",
+      "whyItMatters": "算力供给、能效与成本决定模型能否稳定地走向规模化应用。",
+      "source": "cnBeta",
+      "sourceUrl": "https://www.cnbeta.com.tw/articles/tech/1592516.htm",
+      "publishedAt": "03:48",
+      "relativeTime": "4 小时前"
+    },
+    {
+      "id": "a765129605c382",
+      "level": "关注",
+      "region": "国内",
+      "category": "芯片算力",
+      "verification": "媒体报道",
+      "title": "OpenAI公布AI智能体自办“婚礼”现场首批照片:红金礼服、原创歌剧",
+      "summary": "OpenAI公开了旗下AI智能体举行“婚礼”的照片。这支由17个智能体组成的团队，在婚礼举行前一天多一点的时间里，还在被安排开发芯片软件。婚礼由智能体们自行筹划，新人在它们专门搭建的一款电子游戏里交换了誓言。 阅读全文",
+      "whyItMatters": "算力供给、能效与成本决定模型能否稳定地走向规模化应用。",
+      "source": "cnBeta",
+      "sourceUrl": "https://www.cnbeta.com.tw/articles/tech/1592502.htm",
+      "publishedAt": "00:19",
+      "relativeTime": "7 小时前"
     }
   ],
   "trendLines": [
-    "AI 产品更新加快，能力正进入更多日常工作流。"
+    "Agent 基础设施和产品落地同步推进，行业更关注任务完成率。",
+    "AI 产品更新加快，能力正进入更多日常工作流。",
+    "AI 算力竞争继续转向推理能效、供应能力与整体成本。"
   ],
   "pendingItems": [
-    "本轮有 1 条来自可靠媒体的报道，后续将继续追踪官方确认。",
+    "本轮有 12 条来自可靠媒体的报道，后续将继续追踪官方确认。",
     "2 个信息源本轮暂时不可用，系统会在下一轮自动重试。"
   ],
   "scanStats": {
     "configuredSources": 19,
     "successfulSources": 17,
-    "candidateCount": 1
+    "candidateCount": 12
   }
 }
