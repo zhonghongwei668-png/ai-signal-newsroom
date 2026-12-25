@@ -10828,6 +10828,86 @@
     "9680fb4b7949ef49968627ed83c92a7ec875c7039057b617a10a35ee7398111a": {
       "source": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul\nZXQSEPZXQ\nRabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows…",
       "zh": "OS3 软件大改让 Rabbit R1 获得“重生”\nZXQSEPZXQ\nRabbit 更新了 R1，这是首批投放市场的专用人工智能设备之一，其新软件被称为“重生”，为那些反响不佳的硬件带来了“重生”。 OS3 - 被称为“代理操作系统” - 现已登陆 R1，此前曾在 macOS、Windows 上发布过……"
+    },
+    "93110a524a3e78645e88912ff1a65fed17d0928224c2e3d92d3b3f0cda3775b7": {
+      "source": "WorldShop: Training-Free Scene Editing for Interactive World Models\nZXQSEPZXQ\nAutoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is explored, revising content that has already been generated…",
+      "zh": "WorldShop：交互式世界模型的免培训场景编辑\nZXQSEPZXQ\n自回归世界模型将单个参考图像转变为可探索的环境，在用户导航时逐块生成看不见的内容。然而，虽然这些模型允许用户控制如何探索世界，修改已经生成的内容……"
+    },
+    "7cec9e8ad763e0585a7e2d6bd9e6fd685690ba0a66fc9d26eab0fe7d2eeffa90": {
+      "source": "WAM Beats VLA on Most Tasks in a Controlled Comparison\nZXQSEPZXQ\nComparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B…",
+      "zh": "在受控比较中，WAM 在大多数任务上击败了 VLA\nZXQSEPZXQ\n视觉语言动作模型（VLA）和世界动作模型（WAM）之间的比较通常会混淆预训练骨干网、动作专家和训练数据的差异。我们提出了基于两个规模相当的预训练主干的受控比较：Qwen3-VL-8B……"
+    },
+    "4baa98c5cf719a210a6bc4f6c20cd473dabb00cb97ff4ed2b49667deb2eebf7a": {
+      "source": "RSIBench: Can AI Agents Improve Their Own Harnesses?\nZXQSEPZXQ\nRecursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term…",
+      "zh": "RSIBench：人工智能代理可以改进自己的装备吗？\nZXQSEPZXQ\n递归自我改进（RSI）依赖于一个简单的循环：人工智能系统自我改进，每个更新的版本都会重复这个过程。随着代理工具越来越多地塑造语言模型如何使用上下文、工具和反馈，不断发展这些工具提供了一个看似合理的近期……"
+    },
+    "6273b831a3ae6dd553fcc3b9dbb6320812202f99eed175c80ad76cef9872ba79": {
+      "source": "Strongly Language-Centric Causal World Models\nZXQSEPZXQ\nWorld models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a shallow prompt or a plan written once per clip. We define language centricity a…",
+      "zh": "高度以语言为中心的因果世界模型\nZXQSEPZXQ\n世界模型根据给定的动作、指令或目标来预测场景的进展情况。这种进展大部分可以用文本有效地建模，但当今的视频世界模型大多使用语言作为浅层提示或每个剪辑编写一次的计划。我们将语言中心定义为……"
+    },
+    "9d961191cf73a3a4095f90e182cda1da3f5a5627aadf1acf620b4a3bbd1b1074": {
+      "source": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents\nZXQSEPZXQ\nRecent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks within a single simulator still shares one physical model; training across simulator…",
+      "zh": "RUA-R1：跨机器人使用代理的异构模拟器扩展强化学习\nZXQSEPZXQ\n机器人使用代理（RUAs）的最新进展表明，视觉语言模型可以通过在线强化学习（RL）来学习操作，而无需昂贵的教师演示。然而，在单个模拟器中扩展任务仍然共享一个物理模型；跨模拟器训练..."
+    },
+    "b211be5b2c1be83c79605168b477f653558b6db6ce596fe28aee5f127ebae0a3": {
+      "source": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure\nZXQSEPZXQ\nHard research problems are solved over the long term. A question is posed, partial results accumulate over years, and the line of research ends only when the question is closed. Agents built on large language models can now prove research-level theorems, but one agent covers onl…",
+      "zh": "Ramulus：用于持续研究的多智能体系统，从最初的想法到结束\nZXQSEPZXQ\n从长远来看，困难的研究问题会得到解决。提出一个问题，多年来积累部分结果，只有当问题得到解决时，研究路线才结束。基于大型语言模型构建的代理现在可以证明研究级定理，但一个代理仅涵盖......"
+    },
+    "d47d89ca71331909e91c1a4a0b89781ee5efcdcd4c9967c5190d4e31832977ff": {
+      "source": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning\nZXQSEPZXQ\nLarge language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs…",
+      "zh": "循环权重空间编程：用于长算法推理的法学硕士编写的变压器\nZXQSEPZXQ\n大型语言模型 (LLM) 可以比它们本身在文本中执行算法更好地解释算法。相反，我们要求法学硕士将算法的单个步骤写入块的权重中，并且循环变压器根据输入需要多次重复该块......"
+    },
+    "17985ed8621a65f333a6444599d7c1af90062e5657e771391b9105a3193d6528": {
+      "source": "Auditing LLM-as-a-Judge Biases in Decision Models\nZXQSEPZXQ\nRecent decision models, or System One models, are LLMs trained to judge, which return each option's probability directly. Systems act when a probability crosses a threshold, so a cue that moves it changes the outcome. Generative LLM judges favor an answer for its position, a maj…",
+      "zh": "审计法学硕士作为法官在决策模型中的偏见\nZXQSEPZXQ\n最近的决策模型，或系统一模型，是法学硕士训练来判断的，它直接返回每个选项的概率。当概率超过阈值时，系统就会采取行动，因此移动它的提示会改变结果。生成式法学硕士法官赞成对其立场的回答，一个重要的……"
+    },
+    "94b11238404176423e2ceb8197b1e5fbe85734d41e4c59ab8a8b3c2e172e4eec": {
+      "source": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution\nZXQSEPZXQ\nLarge language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Recent approaches such as GEPA use natural-language reflection to diagnose failures and propose prompt mutations. However, practical optimizat…",
+      "zh": "MO-GEPA：反射文本演化中的帕累托感知多目标搜索\nZXQSEPZXQ\n大型语言模型对提示设计高度敏感，激发了自动提示细化的反射优化方法。最近的方法（例如 GEPA）使用自然语言反射来诊断故障并提出提示突变。然而，实际优化..."
+    },
+    "37084d9da59419c493bddde4ba90afdc5b242cc084fa5d7dbb80221c1cc16ed6": {
+      "source": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases\nZXQSEPZXQ\nEvery year, physicians publish thousands of case reports documenting clinical anomalies that extend current understandings of disease, diagnosis, and therapy. These community-curated signals about atypical patients could be used to improve AI systems' ability to detect unusual c…",
+      "zh": "处于医学理解的边缘：异常病例预测和洞察生成的基准\nZXQSEPZXQ\n每年，医生都会发布数千份病例报告，记录临床异常，扩展当前对疾病、诊断和治疗的理解。这些社区策划的关于非典型患者的信号可用于提高人工智能系统检测异常病例的能力……"
+    },
+    "9a9485266e49fa4d770eb007e12ca880e72a47cb5acf05730a03e15d5f8c87c7": {
+      "source": "Learning to Trade Efficiently with Financial World Models\nZXQSEPZXQ\nGiven a fixed compute budget, can learning to predict the world outperform directly learning to act in it? We investigate this question in financial markets, where decision-making decomposes into predicting market outcomes and optimizing a portfolio given that knowledge. Despite…",
+      "zh": "学习利用金融世界模型进行高效交易\nZXQSEPZXQ\n给定固定的计算预算，学习预测世界能否优于直接学习在世界中采取行动？我们在金融市场中研究这个问题，其中决策分解为预测市场结果并根据这些知识优化投资组合。尽管…"
+    },
+    "15fc09cb51e839136ce34ee88c35411314317e7c4d74979fa3f59ef037cd2faa": {
+      "source": "Optimal Last-Iterate Rates for Strongly Convex Stochastic Gradient Descent\nZXQSEPZXQ\nWe study the optimal anytime convergence rate of the last iterate of stochastic gradient descent for nonsmooth strongly convex functions with predetermined step sizes. We prove that the optimal dimension-free anytime rate is $(\\log t)/t$ for both deterministic and stochastic sub…",
+      "zh": "强凸随机梯度下降的最佳最后迭代速率\nZXQSEPZXQ\n我们研究具有预定步长的非光滑强凸函数的随机梯度下降最后一次迭代的最佳任意时间收敛率。我们证明，对于确定性和随机子来说，最优的无维任何时间速率都是 $(\\log t)/t$..."
+    },
+    "29463b9f6fd3aae17e456c4d0b9c2bc6ba73bae910eb98d29bbed101e9a9934c": {
+      "source": "Finite Groups have no Nontrivial Periodic Automorphism Towers\nZXQSEPZXQ\nWe show that, up to isomorphism, the automorphism tower $\\mathrm{Aut}^n(G)$ of a finite group $G$ cannot be periodic unless it is constant. This answers a question of Simon Thomas in the negative. In other words, if the $n$-fold iterated automorphism group $\\mathrm{Aut}^n(G)$ is…",
+      "zh": "有限群没有非平凡周期性自同构塔\nZXQSEPZXQ\n我们证明，直到同构，有限群 $G$ 的自同构塔 $\\mathrm{Aut}^n(G)$ 不可能是周期性的，除非它是常数。这对西蒙·托马斯的问题给出了否定的回答。换句话说，如果 $n$ 次迭代自同构群 $\\mathrm{Aut}^n(G)$ 是..."
+    },
+    "211ec76edd4d0d4bb5e187403128ac42c4b1a5092987326cf8575230ddc82934": {
+      "source": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss\nZXQSEPZXQ\nLarge language model (LLM) coding agents retrieve records of earlier issues as memory. An unsuitable record can make an agent fail tasks it would solve alone. For agents with memory, known guarantees hold in expectation or with high probability, not in every run. In this study…",
+      "zh": "最后的内存：为具有有限净损失的编码代理存储记录\nZXQSEPZXQ\n大型语言模型 (LLM) 编码代理将早期问题的记录检索为内存。不合适的记录可能会使代理无法完成其单独解决的任务。对于有记忆的代理来说，已知的保证在预期中或以高概率存在，而不是在每次运行中都存在。在这项研究中…"
+    },
+    "9c86afd99c8a097f7b77c64ad33427fd2ac3eb0df3f1d906e299bcc2271d9621": {
+      "source": "Distance based feature selection for microRNA-cancer classification\nZXQSEPZXQ\nMicroRNA (miRNA) expression profiles are of interest as potential cancer biomarkers, but the large number of measured miRNAs and the need to consider combinations of features make informative panel selection challenging. We develop a geometry-driven feature selection framework t…",
+      "zh": "用于 microRNA 癌症分类的基于距离的特征选择\nZXQSEPZXQ\nMicroRNA (miRNA) 表达谱作为潜在的癌症生物标志物受到关注，但大量测量的 miRNA 以及需要考虑特征组合使得信息组选择具有挑战性。我们开发了一个几何驱动的特征选择框架......"
+    },
+    "89a77ac296360d29b0bc1030c36c001b9f8a4a103c1301e71918a4d213d09355": {
+      "source": "Improved Analysis of Stein Variational Gradient Descent\nZXQSEPZXQ\nStein Variational Gradient Descent (SVGD) is a particle-based variational inference method that transports a collection of particles toward a target distribution through deterministic interacting updates. Existing convergence analyses of SVGD can broadly be divided into two regi…",
+      "zh": "Stein 变分梯度下降的改进分析\nZXQSEPZXQ\nStein 变分梯度下降 (SVGD) 是一种基于粒子的变分推理方法，通过确定性交互更新将粒子集合传输到目标分布。现有的 SVGD 收敛分析大致可分为两个区域……"
+    },
+    "3c5b57c001a60c0eefaf2d21976727c1f3c35adf68e4c06cf826bf31a4e68686": {
+      "source": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses\nZXQSEPZXQ\nA pluggable LLM agent harness extends its capabilities with third-party components from different carriers, namely skills, memory, and MCP tools. Prior work has proposed defenses for such components, but most apply to a single carrier. In this paper, we reveal cross-carrier comp…",
+      "zh": "跨运营商组合攻击：可插拔 LLM 代理工具中的新型攻击面\nZXQSEPZXQ\n可插拔的 LLM 代理工具利用来自不同运营商的第三方组件（即技能、内存和 MCP 工具）扩展其功能。先前的工作已经提出了对此类组件的防御，但大多数适用于单个载体。在本文中，我们揭示了跨运营商Comp..."
+    },
+    "70f65baca3117c6f73453f980b984106d64fbad1dd0eb856f41210098f4a8943": {
+      "source": "Waterproof River: An AI Tutor for Waterproof\nZXQSEPZXQ\nWe introduce Waterproof River: An LLM-based tutor that augments the educational software Waterproof. In Waterproof, students can write proofs in controlled natural language. Waterproof River gives additional support with writing proofs in this form. We give an overview of its fe…",
+      "zh": "防水河：人工智能防水导师\nZXQSEPZXQ\n我们推出 Waterproof River：一款基于法学硕士的导师，增强了 Waterproof 教育软件的功能。在防水中，学生可以用受控的自然语言编写证明。 Waterproof River 通过以这种形式编写校样提供额外支持。我们概述了它的特点……"
+    },
+    "8e3303b7b78e99061fac3b7acd32c95ab1e5afeb368e29f6d126636f142b4ef4": {
+      "source": "CoreCalc: A Core Sequent Calculus Tool\nZXQSEPZXQ\nWe present a tool for teaching classical propositional logic using the sequent calculus. The tool is a concise formalization in the Isabelle proof assistant. The formalization shows that the proof system is sound and complete. The tool has been used for several years as a gentle…",
+      "zh": "CoreCalc：核心序列微积分工具\nZXQSEPZXQ\n我们提出了一种使用序列微积分来教授经典命题逻辑的工具。该工具是 Isabelle 证明助手中的简洁形式化工具。形式化表明证明体系健全、完整。该工具已作为温和的工具使用了数年……"
+    },
+    "b2c157cffbe3ed5a29e985a4ffd42204814f5c98a589bde57b2796cccda9cff6": {
+      "source": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents\nZXQSEPZXQ\nReliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Har…",
+      "zh": "RSI-Galaxy：发展、扩展和内部化一般代理的安全带\nZXQSEPZXQ\n在复杂的工具使用环境中，长期LLM代理的可靠执行在很大程度上取决于周围的代理工具——管理提示、规划、工具、内存和上下文工程的脚手架。我们在 RSI-Galaxy（进化、规模化和内部化哈……）中解决了这个问题"
     }
   }
 }
