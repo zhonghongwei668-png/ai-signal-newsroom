@@ -11040,6 +11040,74 @@
     "35e47c11450878662fcdd01ec69f44cf777ae9f570927b2d7667983257d5c1f5": {
       "source": "XPeng CEO says humanoid robots could become more profitable than its cars\nZXQSEPZXQ\nXPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
       "zh": "小鹏汽车首席执行官表示，人形机器人可能比汽车更有利可图\nZXQSEPZXQ\n小鹏汽车创始人兼首席执行官何小鹏告诉TechCrunch，他预计公司的人形机器人业务在三到四年内将产生比汽车业务更多的利润。"
+    },
+    "b53ecbfda43611df1e1fb0153407c7599958fb8fc7b6b779d4fd898a41d80b10": {
+      "source": "Bridging Perceptual and Analytic Dynamics via Function Alignment\nZXQSEPZXQ\nHuman modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predict how another will evolve. Many approaches exploit this relationship by mappin…",
+      "zh": "通过功能对齐连接感知和分析动力学\nZXQSEPZXQ\n复杂过程的人类建模通常涉及捕获同一底层现实的不同方面的多种表示。一种表征中可用的信息可以帮助我们预测另一种表征将如何演变。许多方法通过映射来利用这种关系......"
+    },
+    "8b460fb10d0c953fcd3be5193b764ddd5645399719c383315c463a3c9b744013": {
+      "source": "Toner: Improving Muon and AdamW with Input Geometry\nZXQSEPZXQ\nIn transformers, layer inputs are strongly anisotropic: they have much larger components along a few directions than along the rest. Yet standard pretraining optimizers such as Muon and AdamW do not explicitly account for this input geometry. We introduce Toner, a lightweight pr…",
+      "zh": "Toner：通过输入几何改进 Muon 和 AdamW\nZXQSEPZXQ\n在变压器中，层输入具有很强的各向异性：它们沿几个方向的分量比沿其余方向的分量大得多。然而，标准预训练优化器（例如 Muon 和 AdamW）并未明确考虑此输入几何形状。我们推出 Toner，一种轻质产品……"
+    },
+    "5fcfba7c33d6a91a0e4d778b50c948473cbb873f3d1d0a0cfe122ba0ed6557a6": {
+      "source": "Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching\nZXQSEPZXQ\nFor a finite training set, the exact field of conditional flow matching, which networks approximate, memorises: its deterministic flow returns training examples almost surely. Which modifications of this field, by label noise, classifier-free guidance or compositional generation…",
+      "zh": "哪些干预措施离开训练集？精确条件流匹配中的指导和组合\nZXQSEPZXQ\n对于有限的训练集，网络近似的条件流匹配的精确字段会被记住：其确定性流几乎肯定会返回训练示例。该领域的哪些修改，通过标签噪声、无分类器指导或组合生成......"
+    },
+    "0ba6b23b0c930aef392465ae1606f2d874367fd9670dd80d64d9ed4ea0e21152": {
+      "source": "Selection Regret: Validating Automatic Evaluators for Robot Policies\nZXQSEPZXQ\nAutomatic evaluators choose which robot policy to deploy, yet they are validated by rank correlation with real-robot success over three to eight policies. A rank correlation does not say whether the evaluator's top pick is the best policy or what a wrong pick costs. We introduce…",
+      "zh": "选择遗憾：验证机器人策略的自动评估器\nZXQSEPZXQ\n自动评估器选择要部署的机器人策略，并通过与真实机器人在三到八个策略上的成功的排名相关性来验证它们。排名相关性并不能说明评估者的首选策略是否是最佳策略，或者错误选择的成本。我们介绍……"
+    },
+    "a17919d22c2766948075de0836f7de222e81f35fba2e385d15b940e2fed93a49": {
+      "source": "Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for Self-Supervised Methods\nZXQSEPZXQ\nSelf-supervised learning (SSL) aims to learn reusable representations. However, existing benchmarks, particularly for event-sequence data, provide limited evidence of how effectively the same pretrained encoder can serve multiple downstream tasks. The focus on individual domains…",
+      "zh": "迈向通用序列嵌入：自监督方法的多领域、多任务基准\nZXQSEPZXQ\n自监督学习（SSL）旨在学习可重用的表示。然而，现有的基准，特别是对于事件序列数据，提供的证据有限，无法证明同一预训练编码器如何有效地服务多个下游任务。关注各个领域……"
+    },
+    "c264d9dd3c856525a8b9256f57ee7bbf66ef616f162e294ad6141572a6c70152": {
+      "source": "Poisson Limits of Bernoulli Bandits\nZXQSEPZXQ\nWe study Bernoulli bandits in the ``hard luck'' parameter regime, where the success probabilities are small across actions and contexts, and the time horizon scales inversely with the success probability level. In this regime, we show that the process-level dynamics of a broad c…",
+      "zh": "伯努利老虎机的泊松极限\nZXQSEPZXQ\n我们在“运气不好”的参数体系中研究伯努利老虎机，其中不同动作和环境的成功概率都很小，并且时间范围与成功概率水平成反比。在这种情况下，我们展示了广泛的过程级动态......"
+    },
+    "a8c0ad29e9d13214820fd8bfea7fb035791dccd158a29703dde404815a5123ab": {
+      "source": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations\nZXQSEPZXQ\nFrontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate…",
+      "zh": "WoRV-0：通过模拟演示进行记忆和推理的本机机器人控制\nZXQSEPZXQ\n前沿视觉语言模型 (VLM) 可以通过其本机文本界面控制机器人，甚至可以执行需要记忆和推理的任务。在 RoboMME 上，GPT-6 Astra 的零射击成功率达到 92.1%，但我们评估的三个开放重量机器人控制 VLM 的成功率仅为 2.6-18.5%……"
+    },
+    "8a6c9a9366d7aa95ed2d021b582a6853e5194fc868d341c817f9a514874885c3": {
+      "source": "Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med\nZXQSEPZXQ\nAutomated multilabel thoracic disease classification has substantial clinical value, yet multimodal data and patient privacy constraints complicate AI deployment. We present a federated multimodal learning framework for classifying 14 thoracic conditions using chest X-rays, free…",
+      "zh": "使用 LLaVA-Med 进行多标签胸部疾病分类的联合多模态学习\nZXQSEPZXQ\n自动化多标签胸部疾病分类具有巨大的临床价值，但多模态数据和患者隐私限制使人工智能部署变得复杂。我们提出了一个联合多模式学习框架，用于使用胸部 X 射线对 14 种胸部疾病进行分类，免费……"
+    },
+    "ed965001b4d1641dfcfbd01f45d621930461c3c3551a83d16a0e3f46459dd693": {
+      "source": "Trojan Workers in Decentralized LLM Inference\nZXQSEPZXQ\nDecentralized AI worms such as Akvan shard an open-weight large language model (LLM) across compromised edge and IoT devices to generate exploits without a central server or kill switch. Because the weights are public, a defender can join the swarm with a honeypot (Trojan) worke…",
+      "zh": "去中心化 LLM 推理中的特洛伊木马工作者\nZXQSEPZXQ\nAkvan 等去中心化人工智能蠕虫将开放式大型语言模型 (LLM) 跨受感染的边缘和物联网设备进行分片，以在没有中央服务器或终止开关的情况下生成漏洞利用。由于权重是公开的，防御者可以通过蜜罐（特洛伊木马）工作人员加入群体……"
+    },
+    "aa4b450d4ff730c01b6640756a8c0c5c5dc4de90fa1c3150db83e8cb3e25c350": {
+      "source": "Which Noise Levels Matter in Diffusion on Discrete Data? Learning and Sampling via Log-Sobolev Inequalities\nZXQSEPZXQ\nDiffusion models denoise data across many noise levels. Which levels must be learned accurately, and how do errors at different levels affect generation? We answer both questions for discrete sequences satisfying a discrete log-Sobolev inequality (LSI) with constant $C$. When sc…",
+      "zh": "哪些噪声水平对离散数据的扩散很重要？通过 Log-Sobolev 不等式进行学习和采样\nZXQSEPZXQ\n扩散模型可对多个噪声级别的数据进行降噪。哪些级别必须准确学习，不同级别的错误如何影响生成？我们回答满足离散 log-Sobolev 不等式 (LSI) 且 $C$ 恒定的离散序列的这两个问题。当 SC…"
+    },
+    "800d96c1254fbed5d958a14ff38a789f577fd14660ee41c092bc3faf6b1f75d5": {
+      "source": "PixelWorld: Physically Consistent Video Generation with Pixel Programming\nZXQSEPZXQ\nVideo generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but 3D scene construction can distort geometry or materials and downstream diffusi…",
+      "zh": "PixelWorld：通过像素编程生成物理一致的视频\nZXQSEPZXQ\n视频生成器可以生成视觉上逼真的视频，但仍然难以实现物理一致性。为了更好地模拟物理，最近的混合方法将 3D 模拟与扩散渲染分离，但 3D 场景构建可能会扭曲几何或材料，并导致下游扩散……"
+    },
+    "0d0bb24546ee3b1ed02c4bd93d63fa66cdc37d41a66211fcc0d4d949ca087968": {
+      "source": "uFedProto: Unsupervised Prototype Based Federated Learning for Non-IID Load Forecasting\nZXQSEPZXQ\nAccurate energy load forecasting is essential for the reliable and cost-effective operation of modern power systems. The increasing availability of energy consumption data from distributed sources, such as smart meters and IoT devices, offers opportunities to improve forecasting…",
+      "zh": "uFedProto：用于非独立同分布负载预测的基于无监督原型的联合学习\nZXQSEPZXQ\n准确的能源负荷预测对于现代电力系统的可靠且经济高效的运行至关重要。来自智能电表和物联网设备等分布式来源的能源消耗数据的可用性不断增加，为改进预测提供了机会……"
+    },
+    "381d2750775240da3eca115ac26961437b601b41f9d2bb0a8f6f22212e2127b9": {
+      "source": "Grounding Video Understanding in 4D Motion Evidence\nZXQSEPZXQ\nDespite recent advances in video understanding, vision-language models (VLMs) still struggle to understand and reason about motion. A key challenge is establishing how a scene changes across frames and connecting those dynamics to the objects and events referenced by a question…",
+      "zh": "将视频理解融入 4D 运动证据\nZXQSEPZXQ\n尽管视频理解方面最近取得了进展，但视觉语言模型 (VLM) 仍然难以理解和推理运动。一个关键的挑战是确定场景如何跨帧变化，并将这些动态与问题引用的对象和事件联系起来……"
+    },
+    "f25ca0c50684a584afcb07e1d450209cc4fb68ab12b1a435e43c7f8a790a4c66": {
+      "source": "Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on Language Models\nZXQSEPZXQ\nLarge Language Models (LLMs) are widely used for distributed inference, where separate instances of the model, each serving their own users, such as LLM-powered devices across a hospital's wards or agents from a multi-agent system. Ideally, each of these instances needs safety g…",
+      "zh": "人工智能安全培训大众化：部署在语言模型上的联合推理护栏框架\nZXQSEPZXQ\n大型语言模型 (LLM) 广泛用于分布式推理，其中模型的单独实例各自服务于自己的用户，例如医院病房中由 LLM 驱动的设备或多代理系统中的代理。理想情况下，每个实例都需要安全措施……"
+    },
+    "5d6d1e489fa146b4178a9e74298a0cfc65c48231801c9d9c3db26acae3a2463a": {
+      "source": "Neural networks in contact geometry\nZXQSEPZXQ\nThis article introduces contact neural nets (ContNN) and proves they satisfy the universal approximation theorem in the space of (co-orientation preserving) contactomorphisms of $\\R^{2n+1}.$ It suffices to use two types of contact layers, each with a single hidden neuron (a fixe…",
+      "zh": "接触几何中的神经网络\nZXQSEPZXQ\n本文介绍了接触神经网络（ContNN），并证明它们在 $\\R^{2n+1} 的（同向保持）接触同态空间中满足通用逼近定理。$ 使用两种类型的接触层就足够了，每个接触层都有一个隐藏神经元（一个固定..."
+    },
+    "55cb37a609d80982849ddc112054fb4ad06cba372c4f9badb387c9a5fc24e618": {
+      "source": "Stochastic Geometric-Based Modeling for Partial Offloading Task Computing in Edge-AI Systems\nZXQSEPZXQ\nThis paper proposes a cooperative framework for resource allocation in multi-access edge computing (MEC) under a partial task offloading setting, addressing the joint challenges of learning performance and system efficiency in heterogeneous edge environments. In the proposed arc…",
+      "zh": "边缘人工智能系统中部分卸载任务计算的随机几何建模\nZXQSEPZXQ\n本文提出了一种部分任务卸载设置下多路访问边缘计算（MEC）资源分配的协作框架，解决异构边缘环境中学习性能和系统效率的共同挑战。在提议的弧线中……"
+    },
+    "5e26a83f5dd1be4fcc25b0e1ceb9783a54fd0991e46112d452af6cac2648519b": {
+      "source": "Widening Mathematics: On the Two Foci of Mathematics in the Age of AI\nZXQSEPZXQ\nIt seems that a new pattern has been settling in mathematics: results obtained with AI models are announced together with a formal version for proof assistants, while academics and experts struggle reading the proofs and understanding them. Terence Tao describes this as a transi…",
+      "zh": "拓宽数学：论人工智能时代数学的两个焦点\nZXQSEPZXQ\n数学领域似乎已经形成了一种新模式：人工智能模型获得的结果与证明助理的正式版本一起公布，而学者和专家却在努力阅读证明并理解它们。陶哲轩将其描述为一个过渡……"
     }
   }
 }
