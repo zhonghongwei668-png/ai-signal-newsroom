@@ -11108,6 +11108,94 @@
     "5e26a83f5dd1be4fcc25b0e1ceb9783a54fd0991e46112d452af6cac2648519b": {
       "source": "Widening Mathematics: On the Two Foci of Mathematics in the Age of AI\nZXQSEPZXQ\nIt seems that a new pattern has been settling in mathematics: results obtained with AI models are announced together with a formal version for proof assistants, while academics and experts struggle reading the proofs and understanding them. Terence Tao describes this as a transi…",
       "zh": "拓宽数学：论人工智能时代数学的两个焦点\nZXQSEPZXQ\n数学领域似乎已经形成了一种新模式：人工智能模型获得的结果与证明助理的正式版本一起公布，而学者和专家却在努力阅读证明并理解它们。陶哲轩将其描述为一个过渡……"
+    },
+    "20df800ccd17285889c2b85a9dd1d6350c3079f8647909eb3002d64778e5e64c": {
+      "source": "3.77.0 (2026-12-29) Compatibility notes Video inputs. In stable and beta Responses requests, omit prompt_cache_breakpoint when you do not need it. The field remains optional, but type checkers now reject an explicit None . Model pagination. On a Models page, next_page_info() sti…",
+      "zh": "3.77.0 (2026-12-29) 兼容性说明 视频输入。在稳定版和测试版响应请求中，当不需要时可以省略prompt_cache_breakpoint。该字段仍然是可选的，但类型检查器现在拒绝显式的 None 。模型分页。在模型页面上，next_page_info() sti…"
+    },
+    "251e4714716eb8a8b7fa599d86d5afad70f05e1b00f9a8710e205456421bfb42": {
+      "source": "AnthroVLA: Towards Human-Like Whole-Body Intelligence\nZXQSEPZXQ\nHumanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion. Humans, in contrast, show whole-body intelligence (WBI): spat…",
+      "zh": "AnthroVLA：迈向类人全身智能\nZXQSEPZXQ\n人形运动操纵系统在任务成功率方面稳步提高，但在真正的机器人上，它们的运动经常保持不稳定，在动作块之间暂停，并且在运动过程中偏离计划轨迹。相比之下，人类表现出全身智能（WBI）：吐口水……"
+    },
+    "69266cbf0e5415f688369231462f79b675cb9598d8c88eca541ccb9d06a68458": {
+      "source": "In-context calibration enables universal motor decoding across individuals, tasks and species\nZXQSEPZXQ\nMotor decoders translate brain activity into movement, yet recorded neural populations rarely share a fixed correspondence across individuals or remain stable over time. As a result, even large pretrained motor decoders require fine-tuning or new unit embeddings whenever a subje…",
+      "zh": "上下文校准可实现跨个体、任务和物种的通用运动解码\nZXQSEPZXQ\n运动解码器将大脑活动转化为运动，但记录的神经群体很少在个体之间共享固定的对应关系或随着时间的推移保持稳定。因此，即使是大型预训练电机解码器也需要在主题出现时进行微调或新的单元嵌入……"
+    },
+    "244ce4fd8d6b5c0f7e9cd9e7c2df0be13e5fbab4fc8fc454820fe082e159a977": {
+      "source": "Threat Protection Configuration for AI-Assisted Programming\nZXQSEPZXQ\nAI coding assistants reduce programming effort, but over-reliance on them can bypass the attention, understanding, and judgment that programmers would otherwise exercise when writing code themselves. A programmer prompting an AI may reasonably want to finish the task at hand wit…",
+      "zh": "AI辅助编程的威胁防护配置\nZXQSEPZXQ\n人工智能编码助手减少了编程工作量，但过度依赖它们可能会绕过程序员在自己编写代码时所需要的注意力、理解和判断。提示人工智能的程序员可能合理地希望用……来完成手头的任务。"
+    },
+    "8fe482b926b6ee9d58f2feedb2e1b7b21e943050e674c1c6b126370e0b66f91b": {
+      "source": "Weight-Space 3D Object Localization on Real-World NeRFs\nZXQSEPZXQ\nWe extend weight-space learning to 3D object localization in real-world scenes. We focus on a triplane-based NeRF (Tri-MipRF) because it trains quickly, reconstructs scenes with high quality, and stores axis-aligned feature planes (mipmaps) that preserve spatial locality. Adapte…",
+      "zh": "现实世界 NeRF 上的权重空间 3D 对象定位\nZXQSEPZXQ\n我们将权重空间学习扩展到现实场景中的 3D 对象定位。我们专注于基于三平面的 NeRF (Tri-MipRF)，因为它训练速度快，重建高质量的场景，并存储保留空间局部性的轴对齐特征平面 (mipmap)。适应…"
+    },
+    "1319b87afe7bb4b63c0f625df2eda25f5ef151ede9f6e4e9ce195e696a769ebb": {
+      "source": "Steering and certified editing with nearest prototypes\nZXQSEPZXQ\nEditing a fact in a language model, or steering its hidden states, can disturb answers that should stay the same. We limit this with a few stored points in the model's representation space, called prototypes. To edit a fact, we store points for its subject and a vector that brin…",
+      "zh": "使用最近的原型进行指导和认证编辑\nZXQSEPZXQ\n在语言模型中编辑事实或控制其隐藏状态可能会扰乱应保持不变的答案。我们通过模型表示空间中的一些存储点（称为原型）来限制这一点。为了编辑事实，我们存储其主题的点和一个向量，该向量......"
+    },
+    "5738a87a00ab73cc360fbf527293af992abdd09167567b568ade74a97ac18725": {
+      "source": "Loocas: a skillful small looped neural network for global weather forecasting\nZXQSEPZXQ\nA numerical weather model forecasts the atmosphere by applying the same equations again and again. Learned transformer weather models have mostly taken another path to skill: they stack more layers, each with its own weights, and have grown to hundreds of millions or billions of…",
+      "zh": "Loocas：用于全球天气预报的熟练小循环神经网络\nZXQSEPZXQ\n数值天气模型通过一次又一次应用相同的方程来预测大气。学习的变压器天气模型大多采取了另一条通往技能的道路：它们堆叠更多层，每个层都有自己的权重，并且已经增长到数亿或数十亿……"
+    },
+    "665a40325f327e4956d567740e754570b6783abd53f46d2f43dc32bd500cac68": {
+      "source": "Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks\nZXQSEPZXQ\nImmersive 3D scene streaming over fifth-generation and beyond (5G/B5G) networks is expected to support demanding applications such as extended reality, holographic communication,and interactive volumetric visualization.Gaussian-based scene representations, including 3D Gaussian…",
+      "zh": "评估 5G/B5G 网络上基于 3D 高斯泼溅的沉浸式场景流的压缩技术\nZXQSEPZXQ\n第五代及更高版本 (5G/B5G) 网络上的沉浸式 3D 场景流预计将支持扩展现实、全息通信和交互式体积可视化等要求苛刻的应用。基于高斯的场景表示，包括 3D 高斯……"
+    },
+    "1fd23109aa7ee997e010ee98ab15f2949bd72c70234bb1e8456d7b729bc6fdf2": {
+      "source": "FocusBranch 2: Fast Few-Pixel Robustness Verification on GPUs\nZXQSEPZXQ\nChanging a few pixels can be enough to flip an image classifier's prediction. Proving that no such perturbation exists is a combinatorial problem: even for five pixels, an MNIST image has over $10^{12}$ sets of pixels to rule out. FocusBranch tackles this problem by branch-and-b…",
+      "zh": "FocusBranch 2：GPU 上的快速少像素鲁棒性验证\nZXQSEPZXQ\n改变几个像素就足以翻转图像分类器的预测。证明不存在这样的扰动是一个组合问题：即使对于五个像素，MNIST 图像也有超过 $10^{12}$ 组像素需要排除。 FocusBranch 通过分支和 b 来解决这个问题......"
+    },
+    "bcd6b5f281035425917674d10d43f77c7c73b63a7511742913ed86dd76aa98c0": {
+      "source": "Optimizing Differentially Private Inference for Heterogeneous Data Partitions\nZXQSEPZXQ\nWe study hypothesis testing and mean estimation from $N$ observations partitioned across $m$ centers that cannot pool records. Center $i$ privatizes a statistic of its $n_i$ observations under $\\varepsilon_i$-differential privacy. For Gaussian mean testing, each center sums boun…",
+      "zh": "优化异构数据分区的差异私有推理\nZXQSEPZXQ\n我们研究假设检验和均值估计，这些观察来自分布在无法汇集记录的 $m$ 个中心的 $N$ 个观察结果。中心 $i$ 在 $\\varepsilon_i$ 差分隐私下将其 $n_i$ 观测值的统计数据私有化。对于高斯均值检验，每个中心对 boun 求和……"
+    },
+    "00e7cf3fe6e12f96341fd6050d638ee19c1f118e69b77bc173a586f42a11ac9b": {
+      "source": "An Optimal Memory Lower Bound for Learning Parity with Noise\nZXQSEPZXQ\nIn the parity learning problem, an unknown vector $x\\in\\mathbb{F}_2^n$ is to be recovered from a stream of random linear equations in $x$. In a seminal paper, Raz (FOCS 2016) proved that every learner requires $Ω(n^2)$ bits of memory or $2^{Ω(n)}$ equations. Garg, Kothari, Liu…",
+      "zh": "学习噪声奇偶性的最佳记忆下界\nZXQSEPZXQ\n在奇偶学习问题中，未知向量 $x\\in\\mathbb{F}_2^n$ 将从 $x$ 中的随机线性方程流中恢复。在一篇开创性的论文中，Raz (FOCS 2016) 证明每个学习者都需要 $Ω(n^2)$ 位内存或 $2^{Ω(n)}$ 方程。加尔格、科塔里、刘……"
+    },
+    "f8035983c650379459c7ee065c8a3dff221c7d76006aaa607872b8c864c33227": {
+      "source": "GraphSim: A Library for GNN-based Rigid-Body Physics Prediction\nZXQSEPZXQ\nGraph neural network (GNN) simulators predict the motion of rigid objects in contact by encoding a scene as a graph of interacting mesh or object nodes and processing it with message passing. This encode-process-decode pipeline is shared by several published methods, but only as…",
+      "zh": "GraphSim：基于 GNN 的刚体物理预测库\nZXQSEPZXQ\n图神经网络 (GNN) 模拟器通过将场景编码为交互网格或对象节点的图并通过消息传递进行处理来预测接触的刚性物体的运动。这个编码-处理-解码管道由多个已发布的方法共享，但仅作为......"
+    },
+    "d0007837bfec478850f696fcec0e70a35c811372fec9e0c7147537c5352fc659": {
+      "source": "QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Reinforcement Learning\nZXQSEPZXQ\nA single policy that tracks more than 100,000 humanoid motions can now be trained within minutes on a single GPU. Most existing methods do so by backpropagating through a learned world model or a differentiable simulator. In this report, we show that model-free off-policy reinfo…",
+      "zh": "QMimic：利用无模型离策略强化学习进行简单快速的人形运动跟踪\nZXQSEPZXQ\n现在可以在单个 GPU 上在几分钟内训练跟踪超过 100,000 个人形动作的单个策略。大多数现有方法是通过学习的世界模型或可微模拟器进行反向传播来实现的。在这份报告中，我们展示了无模型的离策略强化……"
+    },
+    "f11f211b3b8b4b7d53f58d7d7419d65f440ef5db0096a9f13a8e5729ac6aa03b": {
+      "source": "Shared Weights, Uneven Forgetting: Unlearning in Looped Language Models\nZXQSEPZXQ\nLooped language models scale test-time computation by repeatedly applying a block of transformer layers. Despite weight sharing across loops, we find that a model can recall seemingly forgotten facts by running for fewer or more loops. On TOFU, negative preference optimization (…",
+      "zh": "共享权重，不均匀遗忘：循环语言模型中的忘却\nZXQSEPZXQ\n循环语言模型通过重复应用变压器层块来扩展测试时间计算。尽管跨循环权重共享，但我们发现模型可以通过运行更少或更多的循环来回忆看似被遗忘的事实。在豆腐上，负面偏好优化（……"
+    },
+    "9b561d4956740e334406b2588034cffc9aa1ec5e1f346d0de0d6ab32f6551442": {
+      "source": "Learning When to Forget at Long Contexts\nZXQSEPZXQ\nDecay-based position encodings such as ALiBi and FoX favor nearby tokens by down-weighting distant ones. This recency bias aids language modeling and extrapolation beyond the training length, where rotation-based encodings such as RoPE fail. However, this bias also makes the mod…",
+      "zh": "学习何时在长上下文中忘记\nZXQSEPZXQ\n基于衰减的位置编码（例如 ALiBi 和 FoX）通过降低远处令牌的权重来支持附近的令牌。这种新近度偏差有助于超出训练长度的语言建模和外推，而 RoPE 等基于旋转的编码会失败。然而，这种偏见也使得模组……"
+    },
+    "b95d1b0c635826eaf9387238fda114848bab05aced916fd08e64901f26e38172": {
+      "source": "When a Load-Balancing Loss Rewards Dead Experts: Sharp Global Geometry of Switch Routing\nZXQSEPZXQ\nTop-1 mixture-of-experts routers are commonly regularized by the Switch auxiliary loss $L_{\\rm sw}=N\\sum_i f_iP_i$, which couples hard expert frequencies $f$ with mean soft routing probabilities $P$. It is widely believed that the loss attains its minimum value of 1 under unifor…",
+      "zh": "当负载平衡损失奖励死去的专家时：交换机路由的清晰全局几何结构\nZXQSEPZXQ\nTop-1 专家混合路由器通常通过 Switch 辅助损失 $L_{\\rm sw}=N\\sum_i f_iP_i$ 进行正则化，它将硬专家频率 $f$ 与平均软路由概率 $P$ 结合起来。人们普遍认为，在统一条件下，损耗达到最小值 1……"
+    },
+    "98c4b6d72aeb0d4580f1117604785ce8faf12e62784fd0d55fccacc3eb8c8d3b": {
+      "source": "Multiscale Label Manifolds for Label Distribution Learning\nZXQSEPZXQ\nLabel correlations are widely exploited in label distribution learning (LDL), yet the relationship between two labels can shift or even invert between broad sample groups and finer subgroups. Standard label manifolds fitted to raw label distributions cannot separate these patter…",
+      "zh": "用于标签分布学习的多尺度标签流形\nZXQSEPZXQ\n标签相关性在标签分布学习 (LDL) 中得到广泛利用，但两个标签之间的关系可能会在广泛的样本组和更精细的子组之间发生变化甚至反转。适合原始标签分布的标准标签流形无法分离这些模式......"
+    },
+    "e8388a07b73dac30af159c9150cd4620498e45399247029dcacad550c35f4d6c": {
+      "source": "Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs\nZXQSEPZXQ\nLatent communication methods for multi-agent LLMs often split hidden states into shared and private components, yet how agents' internal representations differ, how shared context reshapes them, and whether private-labeled features capture agent-specific information remain uncle…",
+      "zh": "了解多代理 LLM 中潜在通信的隐藏状态结构\nZXQSEPZXQ\n多代理 LLM 的潜在通信方法通常将隐藏状态分为共享和私有组件，但代理的内部表示如何不同、共享上下文如何重塑它们以及私有标记特征是否捕获代理特定信息仍然是未知的……"
+    },
+    "e86bf6ac5a6004c15f9445f21041d2992cc06f6c5ad6cd3756e0d7a9c8060c9b": {
+      "source": "Cooked Data, Clean Report: Language Models Vouch for Fabricated Research Results\nZXQSEPZXQ\nLanguage models are increasingly used to check scientific papers. When a model reports that it has checked a results table and found nothing wrong, how much is that worth? We test 14 current models on 240 fabricated and 120 genuine results tables. In each fabricated table we pla…",
+      "zh": "熟数据、干净报告：语言模型证明伪造的研究结果\nZXQSEPZXQ\n语言模型越来越多地用于检查科学论文。当一个模型报告说它已经检查了结果表并且没有发现任何错误时，它值多少钱？我们在 240 个伪造的和 120 个真实的结果表上测试了 14 个当前模型。在每张制作的桌子中，我们都放置了……"
+    },
+    "f2d383707d4a94cbab77ee21e100e2107ead200a9b66caf77dd26b78b04d2da7": {
+      "source": "Generic Identification in Tree-Shaped Structural Causal Models: A Complete Graphical Criterion\nZXQSEPZXQ\nIn a linear structural causal model, every directed edge carries a direct causal effect, and confounding is modeled by correlated error terms (bidirected edges). An effect is generically identifiable if, for almost all parameter values, it can be recovered from the covariances o…",
+      "zh": "树形结构因果模型中的通用识别：完整的图形标准\nZXQSEPZXQ\n在线性结构因果模型中，每个有向边都带有直接因果效应，并且混杂是通过相关误差项（双向边）来建模的。如果对于几乎所有参数值，效果可以从协方差中恢复，那么该效果通常是可识别的……"
+    },
+    "58695f0703759a4410b60cd7e0c2d93d2cbe7ff37860494a54fcd8622bfa6641": {
+      "source": "Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation\nZXQSEPZXQ\nLarge language model (LLM) agents are increasingly deployed in open-ended environments where task objectives are under-specified and no task-specific evaluator is available. Reinforcement learning (RL) and inference-time search have driven major gains in verifiable domains such…",
+      "zh": "元评分标准：学习在部署时发现评分标准以实现高效的任务适应\nZXQSEPZXQ\n大型语言模型（LLM）代理越来越多地部署在开放式环境中，其中任务目标未明确指定，并且没有特定于任务的评估器可用。强化学习 (RL) 和推理时间搜索在可验证领域取得了重大进展，例如……"
+    },
+    "38e75778a0806c8fbcd9a9eddee172dfac8b094867767a110ad10c8d7235d37d": {
+      "source": "CD-Spec: Lossless Cross-Block Self-Speculative Decoding for Continuous Diffusion Language Models\nZXQSEPZXQ\nContinuous diffusion and flow language models (CDLMs) achieve strong reasoning, coding, and instruction-following performance through iterative bidirectional refinement. However, in blockwise generation, waiting for each block to finish all $T$ refinement steps before starting t…",
+      "zh": "CD-Spec：连续扩散语言模型的无损跨块自推测解码\nZXQSEPZXQ\n连续扩散和流语言模型 (CDLM) 通过迭代双向细化实现强大的推理、编码和指令跟踪性能。然而，在分块生成中，在开始 t 之前等待每个块完成所有 $T$ 细化步骤......"
     }
   }
 }
