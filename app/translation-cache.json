@@ -11196,6 +11196,10 @@
     "38e75778a0806c8fbcd9a9eddee172dfac8b094867767a110ad10c8d7235d37d": {
       "source": "CD-Spec: Lossless Cross-Block Self-Speculative Decoding for Continuous Diffusion Language Models\nZXQSEPZXQ\nContinuous diffusion and flow language models (CDLMs) achieve strong reasoning, coding, and instruction-following performance through iterative bidirectional refinement. However, in blockwise generation, waiting for each block to finish all $T$ refinement steps before starting t…",
       "zh": "CD-Spec：连续扩散语言模型的无损跨块自推测解码\nZXQSEPZXQ\n连续扩散和流语言模型 (CDLM) 通过迭代双向细化实现强大的推理、编码和指令跟踪性能。然而，在分块生成中，在开始 t 之前等待每个块完成所有 $T$ 细化步骤......"
+    },
+    "10b8415970552f581e8a9a34403324452b062179d85dbe6c065226a4fd049303": {
+      "source": "AI is coming up with math that even experts find strange\nZXQSEPZXQ\nAI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "zh": "人工智能正在提出连专家都觉得奇怪的数学\nZXQSEPZXQ\n人工智能现在可能会提出自己的想法，包括一种奇怪的新型数学。"
     }
   }
 }
