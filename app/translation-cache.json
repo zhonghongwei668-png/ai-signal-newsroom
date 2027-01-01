@@ -11200,6 +11200,86 @@
     "10b8415970552f581e8a9a34403324452b062179d85dbe6c065226a4fd049303": {
       "source": "AI is coming up with math that even experts find strange\nZXQSEPZXQ\nAI may be coming up with ideas of its own now, including a strange new kind of math.",
       "zh": "人工智能正在提出连专家都觉得奇怪的数学\nZXQSEPZXQ\n人工智能现在可能会提出自己的想法，包括一种奇怪的新型数学。"
+    },
+    "3a6c6a8c3a43431da9d2620f23ca4d10497e090aa260035a415bea53f49e759d": {
+      "source": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior\nZXQSEPZXQ\nLanguage models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape subsequent behavior. We investigate whether a minimal amount of inter-agent context is sufficient to produce such effec…",
+      "zh": "沉默的影响：最小的代理间上下文如何塑造法学硕士的行为\nZXQSEPZXQ\n语言模型越来越多地被部署为与其他代理交互的代理，这增加了来自先前交互的信息可能影响后续行为的可能性。我们研究最少量的代理间上下文是否足以产生这样的效果……"
+    },
+    "abcbf280c2515c1ea53456d0cfdb66c71ff767ecceb3747cd990ea09da307571": {
+      "source": "High-dimensional Bayesian Inversion with Black-box Simulators\nZXQSEPZXQ\nEfficient black-box simulation models are fundamental in hydrology and subsurface characterization due to their accuracy in mimicking complex subsurface processes. However, they do not provide practical ways to compute derivatives, making them incompatible with current state-of-…",
+      "zh": "使用黑盒模拟器进行高维贝叶斯反演\nZXQSEPZXQ\n高效的黑盒模拟模型由于能够准确地模拟复杂的地下过程，因此在水文学和地下表征中至关重要。然而，它们没有提供计算导数的实用方法，使得它们与当前的状态不兼容……"
+    },
+    "9cc6558a8bb94d7c376b1ad6ce845bb914ac789e3f6a6e4955c39bfba1cd625a": {
+      "source": "Supervised extrapolation of quantum many-body eigenstates with neural networks\nZXQSEPZXQ\nAmongst quantum manybody methods exact diagonalization enjoys the unique advantage of producing the exact eigenstates of many-body Hamiltonians when not limited by the exponential growth of the many-body Hilbert space. Here, we investigate the extent to which neural quantum stat…",
+      "zh": "利用神经网络对量子多体本征态进行监督外推\nZXQSEPZXQ\n在量子多体方法中，精确对角化具有独特的优势，可以在不受多体希尔伯特空间指数增长的限制时产生多体哈密顿量的精确本征态。在这里，我们研究神经量子统计的程度……"
+    },
+    "c96b1e2d3ffc0d896b67609decacbb92861382265f5300ca1fcfe0dd00773b76": {
+      "source": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning\nZXQSEPZXQ\nFrontier models meet long inputs by widening the context window. Complementary learning systems theory predicts that a transformer alone is incomplete: like a neocortex without a hippocampus, one substrate cannot serve both fast episodic recall and slow generalization. In Sapien…",
+      "zh": "Sapience：用于长上下文推理和持续学习的混合架构\nZXQSEPZXQ\n前沿模型通过扩大上下文窗口来满足长输入。补充学习系统理论预测，单独的变压器是不完整的：就像没有海马体的新皮质一样，一种基质无法同时服务于快速的情景回忆和缓慢的泛化。在智人…"
+    },
+    "0906fd0ce976f507202e2c11da8b10b7644692db10a60a9efeea8394106f6e49": {
+      "source": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models\nZXQSEPZXQ\nWorld models that plan from images usually need an action label for every step of every episode. LaFreeWM needs labels for only a few: it trains a compact encoder and latent dynamics model end to end on unlabeled video and learns real actions afterwards. An inverse model names t…",
+      "zh": "LaFree 世界模型：针对动作条件 JEPA 世界模型的无标签预训练\nZXQSEPZXQ\n根据图像进行规划的世界模型通常需要为每个情节的每个步骤提供一个动作标签。 LaFreeWM 仅需要少数标签：它在未标记的视频上端到端训练紧凑编码器和潜在动态模型，然后学习真实动作。逆模型命名为..."
+    },
+    "a1be0b82fd3a50bbb7aca7859a18ffe1999c2e1e4cd5a65160567a59a0a1eb41": {
+      "source": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning\nZXQSEPZXQ\nState tracking asks a model to answer questions about the state that a sequence of updates produces. A multimodal large language model can answer such a question correctly under two orders of the same updates even when the relative likelihood of the correct answer differs betwee…",
+      "zh": "理解多模态法学硕士中的状态跟踪：图推理中最终状态充分性的研究\nZXQSEPZXQ\n状态跟踪要求模型回答有关一系列更新所产生的状态的问题。即使正确答案的相对可能性不同，多模态大语言模型也可以在两次相同更新的情况下正确回答这样的问题……"
+    },
+    "0215aeb6ad1bd825cdc799142eb89ecb99dafa63570eeb6407406fd8d14a5c2b": {
+      "source": "Modeling Longitudinal Patient States with an EHR World Model\nZXQSEPZXQ\nMedical world models offer a framework for representing evolving patient states and anticipating future clinical outcomes. Longitudinal electronic health records (EHRs) provide a rich foundation for this goal, but their long, irregular event sequences and heterogeneous measureme…",
+      "zh": "使用 EHR 世界模型对纵向患者状态进行建模\nZXQSEPZXQ\n医学世界模型提供了一个框架来表示不断变化的患者状态和预测未来的临床结果。纵向电子健康记录 (EHR) 为这一目标提供了丰富的基础，但其较长、不规则的事件序列和异构测量......"
+    },
+    "dd5122845146789365eae14dc00c519e3223d2ae22187369e32888cc56c7be63": {
+      "source": "Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict Reasoning Without CoT Grading\nZXQSEPZXQ\nOutcome-supervised reinforcement learning with verifiable rewards (RLVR) improves reasoning without critics, yet uniform credit fails under perturbed premises by conflating prompt-coupled steps with boilerplate and triggering negative-sample entropy explosion, while chain-of-tho…",
+      "zh": "RLVR 的符号对称扰动信用：无奖励中立性和无 CoT 评分的冲突推理\nZXQSEPZXQ\n具有可验证奖励的结果监督强化学习（RLVR）在没有批评的情况下改进了推理，但统一信用在扰动前提下失败了，因为它会将提示耦合步骤与样板混为一谈并触发负样本熵爆炸，而链式推理……"
+    },
+    "717542f164a96aff62b46122ce883725837c3c653bd6fcfa0a415f13bc7a38ed": {
+      "source": "Forgetting Is the Easy Part: What Continual Learning Actually Requires, from Corrections to Shared Memory\nZXQSEPZXQ\nA deployed language model stays fixed, whereas the libraries and facts it was trained on continue to change. We ask what continued training from a store of versioned facts must contain for a model to retain prior knowledge, to learn that a fact has changed, and to apply the chan…",
+      "zh": "遗忘是最容易的部分：持续学习实际上需要什么，从纠正到共享记忆\nZXQSEPZXQ\n部署的语言模型保持不变，而其训练所用的库和事实却不断变化。我们询问版本化事实存储中的持续训练必须包含哪些内容，以便模型保留先验知识、了解事实已发生变化并应用该变化……"
+    },
+    "b2164d6018ada8ee44a3327ecab0aa2985731401c281a535ed01d78700a39a4e": {
+      "source": "Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing on a Variable-Loop Transformer\nZXQSEPZXQ\nVariable-loop transformers spend test-time compute vertically by repeating a recurrent layer block L times per token, rather than horizontally via longer Chain-of-Thought (CoT) traces. One might expect length-penalized reinforcement learning (RL) to push multi-loop models (L>1)…",
+      "zh": "脚手架压缩，而非潜在组合：可变环变压器上的受控 GRPO 令牌压缩\nZXQSEPZXQ\n可变循环变压器通过对每个标记重复循环层块 L 次来垂直花费测试时间计算，而不是通过较长的思想链 (CoT) 轨迹进行水平计算。人们可能期望长度惩罚强化学习 (RL) 能够推动多循环模型 (L>1)……"
+    },
+    "522762c512f469fbc6cc30d29c51ad12ac5f17c177e1a640709a7c5f378b1f96": {
+      "source": "Generalization Under Imperfect Geometry: An Empirical Study of LLM-Based Robot Coding Agents\nZXQSEPZXQ\nCode-based robot-use agents (RUAs) have achieved high success rates on manipulation benchmarks ranging from tabletop grasping to complex kitchen tasks. Humans continuously adjust their reach by observing their hands as they approach an object. In contrast, many RUAs rely on gras…",
+      "zh": "不完美几何下的泛化：基于 LLM 的机器人编码代理的实证研究\nZXQSEPZXQ\n基于代码的机器人使用代理（RUA）在从桌面抓取到复杂厨房任务的操作基准上取得了很高的成功率。人类在接近物体时通过观察自己的手来不断调整其触及范围。相比之下，许多 RUA 依赖草……"
+    },
+    "d977132f40360ca64f55c2cea35c2a63c9990022c5829c1035e682fb388453d6": {
+      "source": "Same Procedure, Different Rules: Continuous Error-Driven Adaptation Across Contexts\nZXQSEPZXQ\nAgents deployed across organizations face a structured stability-plasticity problem. They must reuse common procedures while keeping policy exceptions local, since a repair that works in one organization can violate the rules of another. We introduce the Scoped Error Repair Grap…",
+      "zh": "相同的程序，不同的规则：跨上下文的持续错误驱动适应\nZXQSEPZXQ\n跨组织部署的代理面临着结构化的稳定性-可塑性问题。他们必须重用通用程序，同时将策略例外保留在本地，因为在一个组织中有效的修复可能会违反另一个组织的规则。我们介绍范围错误修复图……"
+    },
+    "9909db803a9476f8b3ae8b2d2406ff4e905b867261ffd97e73dda78a9ead6065": {
+      "source": "Understanding the Principles and Techniques of Efficient LLM Inference\nZXQSEPZXQ\nOn the same phone, a language model can process a prompt faster on the GPU and generate subsequent tokens faster on the CPU. On a server, batch size offers a way to balance aggregate throughput and responsiveness for individual users. We analyze how computation and memory traffi…",
+      "zh": "了解高效 LLM 推理的原理和技术\nZXQSEPZXQ\n在同一部手机上，语言模型可以在 GPU 上更快地处理提示，并在 CPU 上更快地生成后续标记。在服务器上，批量大小提供了一种平衡单个用户的总吞吐量和响应能力的方法。我们分析计算和内存流量如何......"
+    },
+    "e9debc60b0fcb6f7512857c9708559f4ba5553e3d52750c69f9cca12901c5364": {
+      "source": "When Does Scheduling Help? Rules, Fixed Periods and a Learning Agent for Delta-CRDT Synchronization on Battery-Constrained Replicas\nZXQSEPZXQ\nPhones and other battery-powered devices that share data without a dependable network must decide when to send as well as what. Delta-state CRDTs reduce what replicas exchange but leave the timing open. We compare four ways to choose it: immediate synchronization, a fixed period…",
+      "zh": "日程安排什么时候有帮助？电池受限副本上 Delta-CRDT 同步的规则、固定周期和学习代理\nZXQSEPZXQ\n在没有可靠网络的情况下共享数据的手机和其他电池供电设备必须决定何时发送以及发送内容。 Delta-state CRDT 减少了副本交换的内容，但保持了时间开放。我们比较了四种方式来选择：立即同步、固定周期……"
+    },
+    "cbf11cabf28493acddc84f1b7ec6660adad454d076e294a8d0328f9e90a83bda": {
+      "source": "PersonalOSWorld: Benchmarking Persistent Personal Agents in Real Computer Environments\nZXQSEPZXQ\nAI agents are increasingly expected to act as persistent personal stewards rather than single-episode task solvers, yet existing benchmarks either test history-free single-session GUIs or abstract personal life into text and mock APIs. We introduce PersonalOSWorld, an executable…",
+      "zh": "PersonalOSWorld：在真实计算机环境中对持久个人代理进行基准测试\nZXQSEPZXQ\n人们越来越期望人工智能代理充当持久的个人管家，而不是单集任务解决者，但现有的基准测试要么测试无历史记录的单会话 GUI，要么将个人生活抽象为文本和模拟 API。我们介绍 PersonalOSWorld，一个可执行文件......"
+    },
+    "99cb9038739d25b26562e92622c5d66121d009c4e854910481a3a0ff1053989e": {
+      "source": "Retrieve, Expand, Decide: A Modular Design Framework for Long-Term Memory Access\nZXQSEPZXQ\nLong-term memory systems have moved well beyond single-step retrieval, yet the retriever remains virtually the only reusable component, leaving strong mechanisms across systems unable to work together. We propose RED, a framework partitioning memory access by consumed inputs and…",
+      "zh": "检索、扩展、决策：用于长期内存访问的模块化设计框架\nZXQSEPZXQ\n长期记忆系统已经远远超出了单步检索的范围，但检索器实际上仍然是唯一可重复使用的组件，使得跨系统的强大机制无法协同工作。我们提出了 RED，一个通过消耗的输入来划分内存访问的框架......"
+    },
+    "c25c0659bc43e7688206ac190340c9134d1851520b9d3d82aa5bf6a78e9a8781": {
+      "source": "Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms\nZXQSEPZXQ\nHumans develop a mechanistic model of the physical world through interpretable theories, and improve them with data using the scientific method. Video world models also improve with data, but store their knowledge in weights rather than verifiable symbolic laws. How can a physic…",
+      "zh": "通过代理群的下一帧预测来改进物理模拟器\nZXQSEPZXQ\n人类通过可解释的理论开发物理世界的机械模型，并使用科学方法用数据改进它们。视频世界模型也随着数据而改进，但将其知识存储在权重而不是可验证的符号定律中。物理学如何能..."
+    },
+    "0625136ca3e9a5736e3fa5bcb09e0060fec09ce1fd5cd4f4f1a11d216ce2e1aa": {
+      "source": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks\nZXQSEPZXQ\nThe growing concerns regarding data privacy have propelled Federated Learning (FL) as a leading distributed machine learning paradigm, eliminating the need for centralized data pools. However, the distributed and heterogeneous nature of FL systems introduces critical security vu…",
+      "zh": "ARM-FAT：针对对抗攻击的自适应顶点混合联合对抗训练\nZXQSEPZXQ\n对数据隐私的日益关注推动联邦学习（FL）成为领先的分布式机器学习范例，消除了对集中式数据池的需求。然而，FL 系统的分布式和异构性质引入了关键的安全性..."
+    },
+    "054b3aa58dedeca46ce6eca2f42a09a60d2224ccc3da6a6d13b11e23175cb7ed": {
+      "source": "Fighting Goodhart's Law: Measuring Generalization Surprise in AI\nZXQSEPZXQ\nAI evaluation shapes users', researchers', and policymakers' expectations of AI systems, yet the evaluation literature often overlooks evaluating AI systems' difficult-to-predict generalization. To address this, we introduce generalization surprise, a metric approximating how su…",
+      "zh": "对抗古德哈特定律：衡量人工智能中的泛化惊喜\nZXQSEPZXQ\n人工智能评估塑造了用户、研究人员和政策制定者对人工智能系统的期望，但评估文献往往忽视评估人工智能系统难以预测的概括性。为了解决这个问题，我们引入了泛化惊喜，这是一个近似如何…"
+    },
+    "907c5718ea1981ee0256d469e33a54e7a4f066982319068144f2db9842b2dcf9": {
+      "source": "Circular Topological Transforms: Geometric Chirality with Completeness\nZXQSEPZXQ\nGeometric graphs such as point clouds, 3D shapes, and molecular conformations require representations that are both (1) \\emph{$\\operatorname{SE}(n)$-complete}, that representations agree if and only if they differ only by translations and rotations, and (2) \\emph{chirality-aware…",
+      "zh": "圆形拓扑变换：完备的几何手性\nZXQSEPZXQ\n诸如点云、3D 形状和分子构象之类的几何图需要表示（1）\\emph{$\\operatorname{SE}(n)$-complete}，当且仅当它们仅在平移和旋转方面有所不同时，表示才一致，并且（2）\\emph{手性感知......"
     }
   }
 }
