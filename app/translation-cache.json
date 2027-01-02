@@ -11280,6 +11280,18 @@
     "907c5718ea1981ee0256d469e33a54e7a4f066982319068144f2db9842b2dcf9": {
       "source": "Circular Topological Transforms: Geometric Chirality with Completeness\nZXQSEPZXQ\nGeometric graphs such as point clouds, 3D shapes, and molecular conformations require representations that are both (1) \\emph{$\\operatorname{SE}(n)$-complete}, that representations agree if and only if they differ only by translations and rotations, and (2) \\emph{chirality-aware…",
       "zh": "圆形拓扑变换：完备的几何手性\nZXQSEPZXQ\n诸如点云、3D 形状和分子构象之类的几何图需要表示（1）\\emph{$\\operatorname{SE}(n)$-complete}，当且仅当它们仅在平移和旋转方面有所不同时，表示才一致，并且（2）\\emph{手性感知......"
+    },
+    "8325f921469a9d2fff9382f033681e43e33ad3065a49b332b0c6cdd9c8a7b910": {
+      "source": "Plaud says a hacker may have accessed your private recordings and conversations\nZXQSEPZXQ\nHas someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the m…",
+      "zh": "普劳德说黑客可能已经访问了你的私人录音和对话\nZXQSEPZXQ\n有人用 Plaud AI 录音机给你录音过吗？黑客现在可能拥有您所说内容的完整录音、转录和/或人工智能摘要。普劳德刚刚宣布了一起数据泄露事件，一名黑客实际上访问了数据。普劳德 (Plaud) 是其中一位…"
+    },
+    "d1676b3d7784f6a4dc14cbed82ead19f7ca21db9f385816bd8b3da1928a384e4": {
+      "source": "How to regain control of your feed if you’re sticking with social media\nZXQSEPZXQ\nQuitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+      "zh": "如果您坚持使用社交媒体，如何重新控制您的信息流\nZXQSEPZXQ\n退出社交媒体说起来容易做起来难。但是，如果您厌倦了自己的提要并且不准备完全放弃社交媒体，您可以采取措施回收您的提要并使其再次为您服务。"
+    },
+    "c9bfc216a53cfe91d320bb9d74ae9ffc2bdbf1d763f301054afcb045b7c84666": {
+      "source": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party\nZXQSEPZXQ\nAnthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported e…",
+      "zh": "Anthropic 称其“无意”将聊天和位置数据发送给第三方\nZXQSEPZXQ\nAnthropic 表示，两年多来，它“无意”将 Claude 聊天标题和位置数据发送到第三方欺诈预防平台 Sift。在周五的更新中，Anthropic 写道，“Sift 不需要所有这些数据，我们不应该发送它”，据 e…"
     }
   }
 }
